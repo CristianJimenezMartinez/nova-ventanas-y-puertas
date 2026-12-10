@@ -305,7 +305,7 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     specs: [
       { label: 'SEDE Y SHOWROOM FÍSICO', value: 'P.I. La Serreta · Molina de Segura', highlight: true },
-      { label: 'COBERTURA GEOGRAFICA', value: 'Toda la Región de Murcia' },
+      { label: 'COBERTURA GEOGRÁFICA', value: 'Toda la Región de Murcia' },
       { label: 'INSTALACIÓN EN OBRA', value: 'Equipos Propios · UNE 85219' },
       { label: 'FACTOR SOLAR VIDRIO (g)', value: 'Control Solar Selectivo ≤ 0.38' },
       { label: 'ESTUDIO Y MEDICIÓN', value: 'Sin Compromiso en Obra' },

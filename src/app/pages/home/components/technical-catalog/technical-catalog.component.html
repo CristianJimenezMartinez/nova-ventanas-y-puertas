@@ -25,6 +25,7 @@
     </div>
 
     <!-- 2. REJILLA DE LAS 6 SERIES TÉCNICAS NOVA -->
+    <div class="mobile-swipe-hint">DESLIZA LATERALMENTE PARA VER LAS SERIES →</div>
     <div class="series-grid">
       @for (serie of filteredSeries(); track serie.id) {
         <article class="serie-card">
@@ -67,7 +68,7 @@
 
           <div class="serie-card__footer">
             <button type="button" class="btn btn--outline w-100" (click)="scrollToConfigurator()">
-              CONFIGURAR Y PRESUPUESTAR ESTA SERIE →
+              PRESUPUESTAR ESTA SERIE →
             </button>
           </div>
         </article>

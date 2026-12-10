@@ -73,9 +73,9 @@
     inset: 0;
     background: linear-gradient(
       180deg, 
-      rgba(13, 13, 13, 0.2) 0%, 
-      rgba(13, 13, 13, 0.6) 60%, 
-      rgba(13, 13, 13, 0.95) 100%
+      rgba(13, 13, 13, 0.22) 0%, 
+      rgba(13, 13, 13, 0.72) 55%, 
+      rgba(13, 13, 13, 0.96) 100%
     );
     transition: background var(--transition-normal);
   }
@@ -154,8 +154,8 @@
   }
 
   &__desc {
-    font-size: 0.82rem;
-    color: var(--text-secondary);
+    font-size: 0.84rem;
+    color: #D2CCC2;
     line-height: 1.5;
     max-width: 540px;
     margin-bottom: 0.85rem;

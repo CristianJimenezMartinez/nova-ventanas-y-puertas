@@ -24,12 +24,9 @@
   &__overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-      180deg, 
-      rgba(13, 13, 13, 0.45) 0%, 
-      rgba(13, 13, 13, 0.7) 60%, 
-      rgba(13, 13, 13, 0.95) 100%
-    );
+    background:
+      linear-gradient(90deg, rgba(13, 13, 13, 0.86) 0%, rgba(13, 13, 13, 0.56) 58%, rgba(13, 13, 13, 0.25) 100%),
+      linear-gradient(180deg, rgba(13, 13, 13, 0.45) 0%, rgba(13, 13, 13, 0.68) 60%, rgba(13, 13, 13, 0.96) 100%);
   }
 
   &__container {
@@ -70,6 +67,7 @@
 .hero-lead {
   max-width: 640px;
   margin-bottom: 2rem;
+  color: #DDD7CE;
   animation: fadeUp 1s ease-out forwards;
 }
 

@@ -36,7 +36,7 @@ export class SeoLandingComponent implements OnInit {
     if (!current) {
       return [];
     }
-    return this.seoService.landingPages.filter(p => p.slug !== current.slug);
+    return this.seoService.landingPages.filter(p => p.slug !== current.slug).slice(0, 6);
   });
 
   ngOnInit(): void {
