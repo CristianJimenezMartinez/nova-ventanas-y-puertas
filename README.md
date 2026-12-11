@@ -34,7 +34,7 @@ El flujo principal en [`home.component.html`](src/app/pages/home/home.component.
 | 09 | **Projects** | `<app-projects>` | Galería filtrable de proyectos reales (*Casa Mediterránea*, *Villa Altorreal*, *Ático Gran Vía*, *Finca Bioclimática*). |
 | 10 | **Showroom** | `<app-showroom>` | Presentación del showroom físico en Pol. Ind. La Serreta (Molina de Segura, Murcia) y reserva de cita técnica. |
 | 11 | **Final CTA** | `<app-final-cta>` | Cierre de conversión para arquitectos, interioristas y particulares. |
-| 12 | **Footer** | `<app-footer>` | Datos fiscales de Grupo Soto, contacto directo (`+34 613 75 42 71`, `info@novaventanasypuertas.com`) y enlaces legales. |
+| 12 | **Footer** | `<app-footer>` | Datos fiscales de Grupo Soto, contacto directo (`+34 613 75 42 71`, `nova@gruposoto.es`) y enlaces legales. |
 
 ### 1.2. Módulos en Reserva (Prototipo v1 en `components/`)
 Existen 6 componentes adicionales en `src/app/pages/home/components/` y su servicio asociado [`ProductService`](src/app/core/services/product.service.ts) que no se renderizan actualmente en la portada pero contienen lógica reutilizable para el futuro catálogo técnico:
