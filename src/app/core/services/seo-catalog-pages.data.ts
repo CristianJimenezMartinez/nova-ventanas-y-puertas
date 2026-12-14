@@ -43,7 +43,7 @@ export const SEO_CATALOG_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'ACUERDOS MARCO & OFICINA TÉCNICA B2B',
     recommendedSeriesName: 'Catálogo Integral NOVA · 18 Sistemas PVC, Aluminio y Puertas',
-    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogDownloadUrl: 'mailto:nova@gruposoto.es?subject=Solicitud%20Dossier%20T%C3%A9cnico%20NOVA%20(72%20p%C3%A1gs.)',
     catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
@@ -108,7 +108,7 @@ export const SEO_CATALOG_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'GAMA INTEGRAL PUERTAS NOVA · RESIDENCIAL & CONTRACT',
     recommendedSeriesName: 'NOVA ENTRY HPL/Lampre · ARMOR Collection · DOORS Técnicas PVC',
-    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogDownloadUrl: 'mailto:nova@gruposoto.es?subject=Solicitud%20Dossier%20T%C3%A9cnico%20NOVA%20(72%20p%C3%A1gs.)',
     catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
@@ -167,7 +167,7 @@ export const SEO_CATALOG_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'SISTEMAS PORTAL DE PRECISIÓN · NOVA',
     recommendedSeriesName: 'NOVA INVISIFOLD · FOLDING Acordeón · PORTAL PAS / Oscilo-Paralelo',
-    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogDownloadUrl: 'mailto:nova@gruposoto.es?subject=Solicitud%20Dossier%20T%C3%A9cnico%20NOVA%20(72%20p%C3%A1gs.)',
     catalogTitle: 'Catálogo General NOVA — Sistemas Portal, Plegables e Invisifold (72 págs.)',
     faqs: [
       {
@@ -226,7 +226,7 @@ export const SEO_CATALOG_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'INGENIERÍA DE FACHADA Y CUBIERTA ACRISTALADA',
     recommendedSeriesName: 'NOVA FACADE CW 50 · NOVA WINTERGARDEN',
-    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogDownloadUrl: 'mailto:nova@gruposoto.es?subject=Solicitud%20Dossier%20T%C3%A9cnico%20NOVA%20(72%20p%C3%A1gs.)',
     catalogTitle: 'Catálogo General NOVA — Fachadas de Aluminio y Jardín de Invierno (72 págs.)',
     faqs: [
       {

@@ -67,7 +67,7 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'GAMA PVC NOVA · 70 MM A 82 MM (CLASE A A A++)',
     recommendedSeriesName: 'NOVA REVOLUTION 82 · ELITE PLUS 70 · LUX 70 · PROTEC 72',
-    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogDownloadUrl: 'mailto:nova@gruposoto.es?subject=Solicitud%20Cat%C3%A1logo%20General%20NOVA%20(72%20p%C3%A1gs.)',
     catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
@@ -119,7 +119,7 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'SERIE 02 · ALUMINIO HOJA OCULTA',
     recommendedSeriesName: 'NOVA ALU MINIMAL 75 RPT',
-    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogDownloadUrl: 'mailto:nova@gruposoto.es?subject=Solicitud%20Cat%C3%A1logo%20General%20NOVA%20(72%20p%C3%A1gs.)',
     catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
@@ -171,7 +171,7 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'SERIE 05 · PUERTAS ARQUITECTÓNICAS',
     recommendedSeriesName: 'NOVA SHIELD Pivot & Acorazada RC3',
-    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogDownloadUrl: 'mailto:nova@gruposoto.es?subject=Solicitud%20Cat%C3%A1logo%20General%20NOVA%20(72%20p%C3%A1gs.)',
     catalogTitle: 'Catálogo General NOVA — Puertas de Entrada, Seguridad y Accesos (72 págs.)',
     faqs: [
       {
@@ -223,7 +223,7 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'SERIE PORTAL ELEVABLE · ALUMINIO & PVC',
     recommendedSeriesName: 'NOVA HORIZON LIFT Aluminio · NOVA MOTION 82 MAX PVC',
-    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogDownloadUrl: 'mailto:nova@gruposoto.es?subject=Solicitud%20Cat%C3%A1logo%20General%20NOVA%20(72%20p%C3%A1gs.)',
     catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
@@ -327,7 +327,7 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'INGENIERÍA LOCAL · REGIÓN DE MURCIA',
     recommendedSeriesName: 'Gama Completa NOVA · PVC, Aluminio RPT, Mixto y Puertas RC3',
-    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogDownloadUrl: 'mailto:nova@gruposoto.es?subject=Solicitud%20Cat%C3%A1logo%20General%20NOVA%20(72%20p%C3%A1gs.)',
     catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
@@ -379,7 +379,7 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'ESPECIAL COSTA BLANCA · ALICANTE',
     recommendedSeriesName: 'NOVA HORIZON LIFT + NOVA ALU MINIMAL 75 Seaside',
-    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogDownloadUrl: 'mailto:nova@gruposoto.es?subject=Solicitud%20Cat%C3%A1logo%20General%20NOVA%20(72%20p%C3%A1gs.)',
     catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
@@ -431,7 +431,7 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'MÁXIMA BONIFICACIÓN FISCAL · ECCN',
     recommendedSeriesName: 'NOVA THERM 82 (Uw 0.72) & NOVA ALU MINIMAL 75 (Uw 0.88)',
-    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogDownloadUrl: 'mailto:nova@gruposoto.es?subject=Solicitud%20Cat%C3%A1logo%20General%20NOVA%20(72%20p%C3%A1gs.)',
     catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {

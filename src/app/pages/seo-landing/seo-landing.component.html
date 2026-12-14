@@ -100,12 +100,18 @@
               </p>
             </div>
             <div class="nova-action-stack seo-dossier-banner__actions">
-              <a [href]="page.catalogDownloadUrl" target="_blank" rel="noopener nofollow" class="btn btn--champagne">
-                DESCARGAR DOSSIER PDF ↓
+              @if (page.catalogDownloadUrl.startsWith('/catalogs/')) {
+                <a [href]="page.catalogDownloadUrl" target="_blank" rel="noopener nofollow" class="btn btn--champagne">
+                  DESCARGAR DOSSIER PDF ↓
+                </a>
+              } @else {
+                <a [href]="page.catalogDownloadUrl" class="btn btn--champagne">
+                  SOLICITAR DOSSIER EN nova&#64;gruposoto.es →
+                </a>
+              }
+              <a routerLink="/catalogo" class="btn btn--outline">
+                VER CATÁLOGO WEB (18)
               </a>
-              <button type="button" class="btn btn--outline" (click)="scrollToConfigurator()">
-                CONFIGURAR MEDIDAS
-              </button>
             </div>
           </div>
         </div>

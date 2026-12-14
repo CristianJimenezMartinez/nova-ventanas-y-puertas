@@ -26,7 +26,6 @@ export const NOVA_PDF_CATALOGS_DATA: NovaPdfCatalog[] = [
       'Tablas técnicas de acristalamiento, herrajes RC1–RC3 y domótica',
       'Puertas HPL, autoLock AV3, plegables e Invisifold'
     ],
-    downloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
     requestSubject: 'Catálogo General NOVA Ventanas & Puertas (72 págs.)',
     badgeNote: 'RECOMENDADO EMPRESAS'
   },
