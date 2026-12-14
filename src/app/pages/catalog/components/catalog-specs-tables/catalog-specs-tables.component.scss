@@ -1,0 +1,213 @@
+.cat-spec-block {
+  padding: 4rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--color-black);
+}
+
+.cat-block-head {
+  max-width: 780px;
+  margin-bottom: 2.25rem;
+}
+
+.cat-block-title {
+  font-size: clamp(1.35rem, 2.5vw, 2rem);
+  font-weight: 300;
+  color: var(--text-primary);
+  margin: 0.35rem 0 0.75rem;
+}
+
+.cat-block-sub {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.cat-swipe-hint {
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--color-champagne);
+  margin-bottom: 0.6rem;
+
+  @media (min-width: 960px) {
+    display: none;
+  }
+}
+
+.cat-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border-subtle);
+  background: var(--color-black-surface);
+}
+
+.cat-table {
+  width: 100%;
+  min-width: 920px;
+  border-collapse: collapse;
+  text-align: left;
+
+  th,
+  td {
+    padding: 0.95rem 1rem;
+    border-bottom: 1px solid var(--border-subtle);
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    vertical-align: middle;
+  }
+
+  thead th {
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-champagne);
+    background: var(--color-black);
+  }
+
+  tbody tr:hover {
+    background: rgba(198, 173, 130, 0.04);
+  }
+
+  &__model {
+    font-weight: 600;
+    color: var(--text-primary) !important;
+    white-space: nowrap;
+  }
+
+  &__accent {
+    font-weight: 600;
+    color: var(--color-champagne) !important;
+    white-space: nowrap;
+  }
+}
+
+.cat-class-pill {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  border: 1px solid var(--border-champagne);
+  color: var(--color-champagne);
+  white-space: nowrap;
+}
+
+.cat-cards-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (min-width: 1100px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.cat-info-card {
+  border: 1px solid var(--border-subtle);
+  background: var(--color-black-surface);
+  padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  &__title {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--text-primary);
+  }
+
+  &__text {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  &__hl {
+    font-size: 0.82rem;
+    color: var(--color-champagne);
+  }
+
+  &__app {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: auto;
+    padding-top: 0.65rem;
+    border-top: 1px solid var(--border-subtle);
+
+    strong {
+      color: var(--text-secondary);
+    }
+  }
+}
+
+.cat-kicker {
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--color-champagne);
+}
+
+.cat-metric {
+  font-size: 0.88rem;
+  color: var(--text-primary);
+}
+
+.cat-finishes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+
+  @media (min-width: 640px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.cat-finish-card {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid var(--border-subtle);
+  background: var(--color-black-surface);
+}
+
+.cat-finish-swatch {
+  width: 52px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--border-subtle);
+}
+
+.cat-finish-body {
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.cat-finish-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.cat-finish-detail {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}

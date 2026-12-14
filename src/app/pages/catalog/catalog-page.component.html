@@ -1,0 +1,194 @@
+<div class="nova-experience">
+  <app-header></app-header>
+
+  <main class="catalog-page">
+    <!-- 1. HERO EDITORIAL DEL CATÁLOGO COMPLETO -->
+    <section class="cat-hero">
+      <div class="container">
+        <nav class="cat-breadcrumb" aria-label="Ruta de navegación">
+          <a routerLink="/" class="cat-breadcrumb__link">INICIO</a>
+          <span class="cat-breadcrumb__sep">/</span>
+          <span class="cat-breadcrumb__current">CATÁLOGO TÉCNICO COMPLETO</span>
+        </nav>
+
+        <div class="cat-hero__grid">
+          <div>
+            <span class="label-tracked">GAMA INTEGRAL NOVA · RESIDENCIAL, ARQUITECTURA &amp; B2B</span>
+            <h1 class="cat-hero__title">Catálogo Técnico Completo de Ventanas, Puertas, Portales y Cerramientos</h1>
+            <p class="cat-hero__lead">
+              18 sistemas arquitectónicos propios con ingeniería europea certificada (UNE-EN 14351-1, DIN EN 1627 RC1–RC3 y CTE DB-HE / DB-HR / DB-SUA). Fabricación a medida y suministro directo para particulares, constructoras, arquitectos y hoteles en Murcia, Alicante y toda España.
+            </p>
+
+            <!-- Bloque Direct Answer / GEO Quick Summary -->
+            <div class="nova-direct-answer" role="note" aria-label="Resumen técnico rápido NOVA">
+              <strong class="nova-direct-answer__label">RESUMEN TÉCNICO · NOVA VENTANAS &amp; PUERTAS (GRUPO SOTO)</strong>
+              <p>
+                NOVA suministra e instala 4 series de ventanas PVC (70–82 mm, Uf desde 1,0 y Uw desde 0,72 W/m²K), aluminio RPT hoja oculta (50 mm), muros cortina y jardines de invierno, correderas elevables hasta 600 kg/hoja, plegables Invisifold, puertas pivotantes/acorazadas RC3, puertas HPL, Lampre y técnicas PVC, cortinas de cristal y mallorquinas Skuro desde Molina de Segura (Murcia).
+              </p>
+            </div>
+
+            <div class="nova-action-stack">
+              <button type="button" class="btn btn--champagne" (click)="scrollToConfigurator()">
+                SOLICITAR PRESUPUESTO POR HUECOS →
+              </button>
+              <a routerLink="/profesionales-b2b" class="btn btn--outline">
+                CONDICIONES EMPRESAS Y CONSTRUCTORAS (B2B)
+              </a>
+              <button type="button" class="btn btn--outline" (click)="openB2bWhatsApp()">
+                CONSULTA OFICINA TÉCNICA
+              </button>
+            </div>
+          </div>
+
+          <aside class="cat-hero__kpi-panel tabular-nums" aria-label="Cifras clave del catálogo NOVA">
+            <div class="cat-kpi">
+              <span class="cat-kpi__label">SISTEMAS PROPIOS</span>
+              <strong class="cat-kpi__val">{{ allSeries.length }} Series</strong>
+              <span class="cat-kpi__sub">PVC, Aluminio, Portal, Puertas, Mixto y Exterior</span>
+            </div>
+            <div class="cat-kpi">
+              <span class="cat-kpi__label">AISLAMIENTO MÁXIMO</span>
+              <strong class="cat-kpi__val cat-kpi__val--gold">Uw 0,72 W/m²K</strong>
+              <span class="cat-kpi__sub">Triple vidrio 52 mm con Gas Argón al 95% (Ug 0,50)</span>
+            </div>
+            <div class="cat-kpi">
+              <span class="cat-kpi__label">ATENUACIÓN ACÚSTICA</span>
+              <strong class="cat-kpi__val">Hasta 47 dB</strong>
+              <span class="cat-kpi__sub">Permeabilidad Clase 4 · Ventilación paralela RC2</span>
+            </div>
+            <div class="cat-kpi">
+              <span class="cat-kpi__label">SHOWROOM &amp; SEDE</span>
+              <strong class="cat-kpi__val">Molina de Segura</strong>
+              <span class="cat-kpi__sub">Pol. Ind. La Serreta · Murcia · +34 613 75 42 71</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EXPLORADOR COMPLETO DE LAS 18 SERIES -->
+    <section class="cat-explorer" aria-labelledby="explorer-heading">
+      <div class="container">
+        <div class="cat-explorer__head">
+          <div>
+            <span class="label-tracked">FILTRAR POR FAMILIA CONSTRUCTIVA</span>
+            <h2 id="explorer-heading" class="cat-explorer__title">TODOS LOS SISTEMAS DEL CATÁLOGO NOVA</h2>
+          </div>
+
+          <div class="cat-filters" role="tablist" aria-label="Familias de producto NOVA">
+            <button type="button" class="cat-filter" [class.cat-filter--active]="selectedCategory() === 'TODAS'" (click)="setCategory('TODAS')">TODOS ({{ familyCounts().TODAS }})</button>
+            <button type="button" class="cat-filter" [class.cat-filter--active]="selectedCategory() === 'PVC'" (click)="setCategory('PVC')">VENTANAS PVC ({{ familyCounts().PVC }})</button>
+            <button type="button" class="cat-filter" [class.cat-filter--active]="selectedCategory() === 'ALUMINIO'" (click)="setCategory('ALUMINIO')">ALUMINIO &amp; FACHADAS ({{ familyCounts().ALUMINIO }})</button>
+            <button type="button" class="cat-filter" [class.cat-filter--active]="selectedCategory() === 'PORTAL'" (click)="setCategory('PORTAL')">PORTAL &amp; PLEGABLES ({{ familyCounts().PORTAL }})</button>
+            <button type="button" class="cat-filter" [class.cat-filter--active]="selectedCategory() === 'PUERTAS'" (click)="setCategory('PUERTAS')">PUERTAS &amp; RC3 ({{ familyCounts().PUERTAS }})</button>
+            <button type="button" class="cat-filter" [class.cat-filter--active]="selectedCategory() === 'CERRAMIENTOS'" (click)="setCategory('CERRAMIENTOS')">EXTERIOR &amp; SKURO ({{ familyCounts().CERRAMIENTOS }})</button>
+            <button type="button" class="cat-filter" [class.cat-filter--active]="selectedCategory() === 'MIXTO'" (click)="setCategory('MIXTO')">MIXTO ({{ familyCounts().MIXTO }})</button>
+          </div>
+        </div>
+
+        <div class="cat-series-grid">
+          @for (serie of filteredSeries(); track serie.id) {
+            <article class="cat-serie-card">
+              <div>
+                <div class="cat-serie-card__top">
+                  <span class="cat-serie-code">{{ serie.code }}</span>
+                  @if (serie.b2bTag) {
+                    <span class="cat-serie-b2b">{{ serie.b2bTag }}</span>
+                  }
+                </div>
+                <span class="cat-serie-norm">{{ serie.normative }}</span>
+                <h3 class="cat-serie-name">{{ serie.name }}</h3>
+                <p class="cat-serie-summary">{{ serie.summary }}</p>
+
+                <dl class="cat-serie-specs tabular-nums">
+                  <div>
+                    <dt>SECCIÓN</dt>
+                    <dd>{{ serie.depthMm }}</dd>
+                  </div>
+                  <div>
+                    <dt>TÉRMICO</dt>
+                    <dd class="is-gold">{{ serie.uwValue }}</dd>
+                  </div>
+                  <div>
+                    <dt>ACÚSTICA</dt>
+                    <dd>{{ serie.acousticRw }}</dd>
+                  </div>
+                  <div>
+                    <dt>SEGURIDAD</dt>
+                    <dd>{{ serie.securityClass }}</dd>
+                  </div>
+                </dl>
+
+                <ul class="cat-serie-hl">
+                  @for (hl of serie.highlights; track hl) {
+                    <li><span>✦</span><span>{{ hl }}</span></li>
+                  }
+                </ul>
+              </div>
+
+              <div class="cat-serie-actions">
+                <button type="button" class="btn btn--outline w-100" (click)="scrollToConfigurator()">
+                  PEDIR PRESUPUESTO →
+                </button>
+                @if (serie.landingSlug) {
+                  <a [routerLink]="serie.landingSlug" class="cat-serie-link">FICHA TÉCNICA Y NORMATIVA →</a>
+                }
+              </div>
+            </article>
+          }
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TABLAS COMPARATIVAS, VIDRIOS ARGÓN 95%, INNOVACIÓN Y CARTA DE ACABADOS -->
+    <app-catalog-specs-tables></app-catalog-specs-tables>
+
+    <!-- 4. BANNER CONVERSIÓN B2B EMPRESAS -->
+    <section class="cat-b2b-strip">
+      <div class="container">
+        <div class="cat-b2b-box">
+          <div>
+            <span class="label-tracked">DIVISIÓN PROFESIONAL · GRUPO SOTO</span>
+            <h2 class="cat-b2b-box__title">¿Constructora, Estudio de Arquitectura, Promotora, Casa Modular u Hotel?</h2>
+            <p class="cat-b2b-box__text">
+              Valoramos mediciones y planos en 24–48 h laborables. Suministro directo a obra en toda España o instalación llave en mano UNE 85219 en Murcia y Alicante, con Marcado CE, DoP, facturación de obra (ISP 0% / IVA 10% / VeriFactu) y showroom privado para tus clientes.
+            </p>
+          </div>
+          <div class="nova-action-stack cat-b2b-box__actions">
+            <a routerLink="/profesionales-b2b" class="btn btn--champagne">ACCEDER AL CANAL B2B →</a>
+            <a href="/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf" target="_blank" rel="noopener nofollow" class="btn btn--outline">DESCARGAR PDF (72 PÁGS.) ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FAQS VISIBLES EN DOM -->
+    <section class="cat-faqs-section">
+      <div class="container">
+        <span class="label-tracked">RESPUESTAS TÉCNICAS DEL CATÁLOGO</span>
+        <h2 class="cat-explorer__title">PREGUNTAS FRECUENTES SOBRE SISTEMAS Y PRESCRIPCIÓN NOVA</h2>
+        <div class="cat-faqs-list">
+          @for (faq of faqs; track faq.id; let idx = $index) {
+            <details class="cat-faq" [open]="idx === 0">
+              <summary class="cat-faq__trigger">
+                <div>
+                  <span class="cat-serie-code">{{ faq.normativeTag }}</span>
+                  <span class="cat-faq__q">{{ faq.question }}</span>
+                </div>
+                <span class="cat-faq__plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="cat-faq__body">
+                <p>{{ faq.answer }}</p>
+              </div>
+            </details>
+          }
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONFIGURADOR Y CAPTACIÓN -->
+    <app-solution-finder></app-solution-finder>
+  </main>
+
+  <app-footer></app-footer>
+</div>

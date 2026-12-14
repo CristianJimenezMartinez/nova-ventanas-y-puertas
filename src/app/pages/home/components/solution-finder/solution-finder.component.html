@@ -166,10 +166,17 @@
             </div>
           </div>
 
+          @if (validationError()) {
+            <div class="lead-error-banner">{{ validationError() }}</div>
+          }
+
           @if (leadSubmitted()) {
             <div class="lead-success-banner">
               <strong>✓ SOLICITUD REGISTRADA EN OFICINA TÉCNICA NOVA</strong>
-              <span>Un ingeniero de presupuestación contactará contigo en menos de 24h laborables.</span>
+              <span>
+                Nuestro equipo contactará contigo en menos de 24–48 h laborables. Si deseas adjuntar planos o mediciones, envíalos a
+                <a href="mailto:nova@gruposoto.es" class="lead-mail-link">nova&#64;gruposoto.es</a>.
+              </span>
             </div>
           }
 
@@ -179,6 +186,12 @@
               class="btn btn--champagne w-100"
               (click)="submitLeadToCrm()">
               SOLICITAR ESTUDIO Y MEDICIÓN →
+            </button>
+            <button 
+              type="button" 
+              class="btn btn--outline w-100"
+              (click)="openEmailDirect()">
+              ENVIAR POR EMAIL (nova&#64;gruposoto.es)
             </button>
             <button 
               type="button" 

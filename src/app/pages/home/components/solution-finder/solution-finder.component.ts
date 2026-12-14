@@ -25,6 +25,7 @@ export class SolutionFinderComponent {
   readonly clientCity = signal<string>('Murcia');
   readonly projectType = signal<WebLeadSubmission['projectType']>('OBRA_NUEVA');
   readonly leadSubmitted = signal<boolean>(false);
+  readonly validationError = signal<string>('');
 
   readonly recommendation = computed<SolutionRecommendation>(() => {
     return this.novaService.getRecommendation(this.selectedNeed(), this.selectedPriority());
@@ -33,20 +34,28 @@ export class SolutionFinderComponent {
   setNeed(need: 'ventana' | 'puerta' | 'cerramiento'): void {
     this.selectedNeed.set(need);
     this.leadSubmitted.set(false);
+    this.validationError.set('');
   }
 
   setPriority(priority: 'aislamiento' | 'diseno' | 'seguridad' | 'eficiencia'): void {
     this.selectedPriority.set(priority);
     this.leadSubmitted.set(false);
+    this.validationError.set('');
   }
 
   submitLeadToCrm(): void {
     const rec = this.recommendation();
     const name = this.clientName().trim() || 'Cliente Web NOVA';
     const phone = this.clientPhone().trim() || 'Pendiente confirmar';
-    const email = this.clientEmail().trim() || 'sin-email@cliente.es';
+    const email = this.clientEmail().trim().toLowerCase();
     const city = this.clientCity().trim() || 'Murcia';
 
+    if (email && !this.portalStore.isValidEmail(email)) {
+      this.validationError.set('Introduce un correo electrónico válido (ej. nombre@empresa.es).');
+      return;
+    }
+
+    this.validationError.set('');
     this.portalStore.registerWebLead({
       fullName: name,
       phone,
@@ -57,6 +66,26 @@ export class SolutionFinderComponent {
     });
 
     this.leadSubmitted.set(true);
+  }
+
+  openEmailDirect(): void {
+    const rec = this.recommendation();
+    const subject = `Solicitud de estudio técnico NOVA · ${rec.system} (${this.clientCity() || 'Murcia'})`;
+    const body = [
+      'Hola equipo de NOVA Ventanas & Puertas,',
+      '',
+      'Solicito estudio técnico y valoración para mi proyecto:',
+      `• Nombre / Empresa: ${this.clientName().trim() || 'Por indicar'}`,
+      `• Teléfono: ${this.clientPhone().trim() || 'Por indicar'}`,
+      `• Correo: ${this.clientEmail().trim() || 'Por indicar'}`,
+      `• Municipio de la obra: ${this.clientCity().trim() || 'Murcia'}`,
+      `• Tipología: ${this.projectType()}`,
+      `• Solución recomendada: ${rec.title}`,
+      `• Sistema: ${rec.system}`,
+      '',
+      'Adjunto / facilitaré planos o mediciones si procede. Gracias.'
+    ].join('\n');
+    window.location.href = `mailto:nova@gruposoto.es?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   }
 
   openWhatsAppDirect(): void {

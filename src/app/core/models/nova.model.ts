@@ -47,11 +47,19 @@ export interface SolutionRecommendation {
   imageUrl: string;
 }
 
+export type NovaSeriesCategory =
+  | 'PVC'
+  | 'ALUMINIO'
+  | 'PORTAL'
+  | 'PUERTAS'
+  | 'MIXTO'
+  | 'CERRAMIENTOS';
+
 export interface NovaTechnicalSeries {
   id: string;
   code: string;
   name: string;
-  category: 'PVC' | 'ALUMINIO' | 'MIXTO' | 'PUERTAS' | 'CERRAMIENTOS';
+  category: NovaSeriesCategory;
   depthMm: string;
   uwValue: string;
   acousticRw: string;
@@ -60,6 +68,46 @@ export interface NovaTechnicalSeries {
   normative: string;
   summary: string;
   highlights: string[];
+  landingSlug?: string;
+  featured?: boolean;
+  b2bTag?: string;
+}
+
+export interface CatalogPvcComparisonRow {
+  model: string;
+  chambers: string;
+  depthMm: string;
+  seals: string;
+  glazingMm: string;
+  ufValue: string;
+  energyClass: string;
+  aluCladding: string;
+  idealUse: string;
+}
+
+export interface CatalogGlazingSpec {
+  id: string;
+  code: string;
+  title: string;
+  composition: string;
+  ugValue: string;
+  highlight: string;
+  application: string;
+}
+
+export interface CatalogInnovationFeature {
+  id: string;
+  kicker: string;
+  title: string;
+  metric: string;
+  description: string;
+}
+
+export interface CatalogFinishOption {
+  name: string;
+  family: 'FOLIADO' | 'ARQUITECTONICO';
+  swatchHex: string;
+  detail: string;
 }
 
 export interface NovaPdfCatalog {
@@ -70,8 +118,9 @@ export interface NovaPdfCatalog {
   pages: number;
   category: string;
   specs: string[];
-  downloadUrl: string;
+  downloadUrl?: string;
   requestSubject: string;
+  badgeNote?: string;
 }
 
 export interface NovaTechnicalFaq {

@@ -25,6 +25,11 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/home/home.component').then(m => m.HomeComponent)
   },
   {
+    path: 'catalogo',
+    loadComponent: () =>
+      import('./pages/catalog/catalog-page.component').then(m => m.CatalogPageComponent)
+  },
+  {
     path: 'portal/login',
     loadComponent: () =>
       import('./portal/pages/login/portal-login.component').then(m => m.PortalLoginComponent)

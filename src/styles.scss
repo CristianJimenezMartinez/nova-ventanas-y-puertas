@@ -286,6 +286,23 @@ button, input, textarea, select {
   border: none;
 }
 
+.nova-action-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  .btn { width: 100%; white-space: normal; padding: 0.9rem 1.25rem; font-size: 0.72rem; letter-spacing: 0.12em; }
+  @media (min-width: 640px) { flex-direction: row; flex-wrap: wrap; .btn { width: auto; } }
+}
+
+.nova-direct-answer {
+  border-left: 2px solid var(--color-champagne);
+  background: var(--color-black-surface);
+  padding: 0.95rem 1.2rem;
+  margin-bottom: 1.35rem;
+  &__label { display: block; font-size: 0.64rem; font-weight: 700; letter-spacing: 0.16em; color: var(--color-champagne); margin-bottom: 0.35rem; }
+  p { font-size: 0.85rem; color: var(--text-primary); line-height: 1.58; }
+}
+
 /* ==========================================================================
    Sistema Homogéneo de Legibilidad, Tipografía Única (Inter) y Contraste
    ========================================================================== */

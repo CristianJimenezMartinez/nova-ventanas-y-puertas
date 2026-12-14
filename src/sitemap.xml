@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://novaventanasypuertas.com/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12,30 +12,50 @@
     </image:image>
     <image:image>
       <image:loc>https://novaventanasypuertas.com/assets/images/solution-ventanas.jpg</image:loc>
-      <image:title>Sistemas de Ventanas de Hoja Oculta NOVA</image:title>
+      <image:title>Sistemas de Ventanas de Hoja Oculta y PVC Clase A NOVA</image:title>
     </image:image>
     <image:image>
       <image:loc>https://novaventanasypuertas.com/assets/images/solution-puertas.jpg</image:loc>
-      <image:title>Puertas Pivotantes Monumentales y de Seguridad RC3</image:title>
+      <image:title>Puertas Pivotantes Monumentales, HPL y Acorazadas RC3</image:title>
     </image:image>
     <image:image>
       <image:loc>https://novaventanasypuertas.com/assets/images/solution-correderas.jpg</image:loc>
-      <image:title>Correderas Elevables a Cota Cero</image:title>
+      <image:title>Correderas Elevables a Cota Cero y Sistemas Portal NOVA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://novaventanasypuertas.com/catalogo</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://novaventanasypuertas.com/assets/images/hero-architecture.jpg</image:loc>
+      <image:title>Catálogo Técnico Completo NOVA — 18 Sistemas PVC, Aluminio, Puertas y Cerramientos</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://novaventanasypuertas.com/profesionales-b2b</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://novaventanasypuertas.com/assets/images/arch-statement.jpg</image:loc>
+      <image:title>Suministro B2B de Ventanas y Puertas para Constructoras, Arquitectos y Hoteles NOVA</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://novaventanasypuertas.com/ventanas-pvc-passivhaus</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://novaventanasypuertas.com/assets/images/material-pvc.jpg</image:loc>
-      <image:title>Ventanas de PVC Clase A Passivhaus NOVA THERM 82</image:title>
+      <image:title>Ventanas de PVC Clase A Passivhaus NOVA Revolution 82, Elite Plus 70, Lux 70 y Protec 72</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://novaventanasypuertas.com/ventanas-aluminio-hoja-oculta</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -45,7 +65,7 @@
   </url>
   <url>
     <loc>https://novaventanasypuertas.com/puertas-pivotantes-acorazadas-rc3</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -54,18 +74,48 @@
     </image:image>
   </url>
   <url>
+    <loc>https://novaventanasypuertas.com/puertas-entrada-hpl-tecnicas-pvc</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://novaventanasypuertas.com/assets/images/solution-puertas.jpg</image:loc>
+      <image:title>Puertas de Entrada HPL y Lampre, Acorazadas Armor y Puertas Técnicas en PVC NOVA</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://novaventanasypuertas.com/correderas-elevables-cota-cero</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://novaventanasypuertas.com/assets/images/solution-correderas.jpg</image:loc>
-      <image:title>Correderas Elevables a Cota Cero NOVA HORIZON LIFT</image:title>
+      <image:title>Correderas Elevables a Cota Cero NOVA HORIZON LIFT y MOTION 82 MAX</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://novaventanasypuertas.com/sistemas-plegables-invisifold-osciloparalelas</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://novaventanasypuertas.com/assets/images/grand-format.jpg</image:loc>
+      <image:title>Puertas Plegables Acordeón, Invisifold y Portales Oscilo-Paralelos PAS NOVA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://novaventanasypuertas.com/muro-cortina-fachadas-jardin-invierno</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://novaventanasypuertas.com/assets/images/hero-architecture.jpg</image:loc>
+      <image:title>Muros Cortina de Aluminio CW 50 y Jardines de Invierno NOVA</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://novaventanasypuertas.com/cerramientos-cortinas-cristal-bioclimatica</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -74,8 +124,18 @@
     </image:image>
   </url>
   <url>
+    <loc>https://novaventanasypuertas.com/mallorquinas-contraventanas-skuro</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://novaventanasypuertas.com/assets/images/project-cieza.jpg</image:loc>
+      <image:title>Contraventanas y Mallorquinas Arquitectónicas NOVA Skuro</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://novaventanasypuertas.com/ventanas-y-puertas-murcia</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -85,7 +145,7 @@
   </url>
   <url>
     <loc>https://novaventanasypuertas.com/ventanas-y-puertas-alicante</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -95,7 +155,7 @@
   </url>
   <url>
     <loc>https://novaventanasypuertas.com/deducciones-irpf-cambio-ventanas</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>

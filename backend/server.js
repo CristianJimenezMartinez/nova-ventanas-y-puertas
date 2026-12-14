@@ -6,6 +6,7 @@
 const http = require('http');
 const { Pool } = require('pg');
 const nodemailer = require('nodemailer');
+const { notifyNewWebLead } = require('./lead-notifier');
 const {
   hashPassword,
   verifyPassword,
@@ -417,7 +418,15 @@ async function handleRequest(req, res) {
           String(lead.recommendedSystem || 'Cliente NOVA').slice(0, 300)
         ]
       );
-      return sendJson(req, res, 201, { ok: true, id });
+      notifyNewWebLead({
+        fullName: String(lead.fullName || 'Cliente NOVA').slice(0, 180),
+        phone: String(lead.phone || '').slice(0, 50),
+        email: cleanEmail.slice(0, 180),
+        city: String(lead.city || 'Murcia').slice(0, 100),
+        projectType: String(lead.projectType || 'OBRA_NUEVA').slice(0, 60),
+        recommendedSystem: String(lead.recommendedSystem || 'Cliente NOVA').slice(0, 300)
+      }).catch(err => console.warn('[nova-api lead notify skipped]:', err.message));
+      return sendJson(req, res, 201, { ok: true, id, notifyEmail: 'nova@gruposoto.es' });
     }
 
     // 8. Envío de Correo Corporativo SMTP
@@ -448,7 +457,7 @@ async function handleRequest(req, res) {
         [
           id,
           tenantId,
-          payload.accountEmail || 'gerencia@gruposoto.es',
+          payload.accountEmail || 'nova@gruposoto.es',
           payload.counterpartEmail || '',
           payload.counterpartName || '',
           payload.linkedDocumentCode || '',

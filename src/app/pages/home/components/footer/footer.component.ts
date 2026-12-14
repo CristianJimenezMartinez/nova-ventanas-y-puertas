@@ -17,11 +17,17 @@ export class FooterComponent {
   readonly activeLegalModal = signal<LegalDocType>(null);
 
   readonly seoSpecialties = [
-    { slug: '/ventanas-pvc-passivhaus', label: 'Ventanas PVC Passivhaus' },
+    { slug: '/catalogo', label: 'Catálogo Completo NOVA (18 Sistemas)' },
+    { slug: '/profesionales-b2b', label: 'Canal B2B Constructoras y Arquitectos' },
+    { slug: '/ventanas-pvc-passivhaus', label: 'Ventanas PVC Passivhaus (70–82 mm)' },
     { slug: '/ventanas-aluminio-hoja-oculta', label: 'Aluminio RPT Hoja Oculta' },
-    { slug: '/puertas-pivotantes-acorazadas-rc3', label: 'Puertas Pivotantes & RC3' },
-    { slug: '/correderas-elevables-cota-cero', label: 'Correderas Cota Cero' },
+    { slug: '/puertas-pivotantes-acorazadas-rc3', label: 'Puertas Pivotantes & Acorazadas RC3' },
+    { slug: '/puertas-entrada-hpl-tecnicas-pvc', label: 'Puertas HPL, Lampre, Armor & Técnicas PVC' },
+    { slug: '/correderas-elevables-cota-cero', label: 'Correderas Elevables Cota Cero & Motion 82' },
+    { slug: '/sistemas-plegables-invisifold-osciloparalelas', label: 'Plegables, Invisifold & Oscilo-Paralelas PAS' },
+    { slug: '/muro-cortina-fachadas-jardin-invierno', label: 'Muros Cortina, Fachadas & Jardín de Invierno' },
     { slug: '/cerramientos-cortinas-cristal-bioclimatica', label: 'Cortinas de Cristal & Bioclimática' },
+    { slug: '/mallorquinas-contraventanas-skuro', label: 'Mallorquinas y Contraventanas Skuro' },
     { slug: '/ventanas-y-puertas-murcia', label: 'Ventanas y Puertas en Murcia' },
     { slug: '/ventanas-y-puertas-alicante', label: 'Ventanas en Alicante & Costa Blanca' },
     { slug: '/deducciones-irpf-cambio-ventanas', label: 'Deducción IRPF Cambio Ventanas' }

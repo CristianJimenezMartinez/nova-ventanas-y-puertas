@@ -9,6 +9,8 @@
           <nav class="seo-breadcrumb" aria-label="Ruta de navegación">
             <a routerLink="/" class="seo-breadcrumb__link">INICIO</a>
             <span class="seo-breadcrumb__sep">/</span>
+            <a routerLink="/catalogo" class="seo-breadcrumb__link">CATÁLOGO</a>
+            <span class="seo-breadcrumb__sep">/</span>
             <span class="seo-breadcrumb__current">{{ page.categoryBadge }}</span>
           </nav>
 
@@ -22,18 +24,27 @@
               <h1 class="seo-hero__title">{{ page.h1 }}</h1>
               <p class="seo-hero__subtitle">{{ page.subtitle }}</p>
 
+              <!-- Resumen Direct Answer optimizado para buscadores e IA (GEO) -->
+              <div class="nova-direct-answer seo-direct-answer" role="note" aria-label="Resumen técnico rápido">
+                <span class="nova-direct-answer__label">RESUMEN TÉCNICO · NOVA VENTANAS &amp; PUERTAS</span>
+                <p>{{ page.metaDescription }}</p>
+              </div>
+
               <div class="seo-hero__paragraphs">
                 @for (p of page.introParagraphs; track p) {
                   <p>{{ p }}</p>
                 }
               </div>
 
-              <div class="seo-hero__actions">
+              <div class="nova-action-stack">
                 <button type="button" class="btn btn--champagne" (click)="scrollToConfigurator()">
                   PRESUPUESTO TÉCNICO →
                 </button>
+                <a href="mailto:nova@gruposoto.es" class="btn btn--outline">
+                  nova&#64;gruposoto.es
+                </a>
                 <button type="button" class="btn btn--outline" (click)="openWhatsAppDirect(page)">
-                  CONSULTA OFICINA TÉCNICA
+                  WHATSAPP TÉCNICO
                 </button>
               </div>
             </div>
@@ -88,7 +99,7 @@
                 Secciones constructivas a escala, tablas de transmitancia térmica Uw, atenuación acústica Rw y prescripción según el Código Técnico de la Edificación (CTE).
               </p>
             </div>
-            <div class="seo-dossier-banner__actions">
+            <div class="nova-action-stack seo-dossier-banner__actions">
               <a [href]="page.catalogDownloadUrl" target="_blank" rel="noopener nofollow" class="btn btn--champagne">
                 DESCARGAR DOSSIER PDF ↓
               </a>
@@ -114,20 +125,18 @@
 
           <div class="seo-faqs-list">
             @for (faq of page.faqs; track faq.question; let idx = $index) {
-              <div class="seo-faq-item" [class.seo-faq-item--open]="openFaqIndex() === idx">
-                <button type="button" class="seo-faq-trigger" (click)="toggleFaq(idx)">
+              <details class="seo-faq-item" [open]="idx === 0">
+                <summary class="seo-faq-trigger">
                   <div class="seo-faq-trigger__left">
                     <span class="seo-faq-norm">{{ faq.normative }}</span>
                     <span class="seo-faq-q">{{ faq.question }}</span>
                   </div>
-                  <span class="seo-faq-icon">{{ openFaqIndex() === idx ? '−' : '+' }}</span>
-                </button>
-                @if (openFaqIndex() === idx) {
-                  <div class="seo-faq-body">
-                    <p>{{ faq.answer }}</p>
-                  </div>
-                }
-              </div>
+                  <span class="seo-faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <div class="seo-faq-body">
+                  <p>{{ faq.answer }}</p>
+                </div>
+              </details>
             }
           </div>
         </div>
@@ -141,6 +150,11 @@
         <div class="container">
           <span class="label-tracked">EXPLORAR OTRAS SOLUCIONES TÉCNICAS NOVA</span>
           <div class="seo-related-grid">
+            <a routerLink="/catalogo" class="seo-related-card seo-related-card--featured">
+              <span class="seo-related-card__badge">CATÁLOGO INTEGRAL NOVA</span>
+              <strong class="seo-related-card__title">Ver los 18 Sistemas Técnicos, Tablas PVC, Vidrios Argón 95% y Acabados</strong>
+              <span class="seo-related-card__arrow">EXPLORAR CATÁLOGO COMPLETO →</span>
+            </a>
             @for (rel of relatedPages(); track rel.slug) {
               <a [routerLink]="['/', rel.slug]" class="seo-related-card">
                 <span class="seo-related-card__badge">{{ rel.categoryBadge }}</span>

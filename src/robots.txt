@@ -1,9 +1,63 @@
+# NOVA Ventanas & Puertas — Políticas de Rastreo SEO & GEO (AI Search)
 User-agent: *
 Allow: /
 Disallow: /api/
 
-# Sitemap oficial para Google Search Console y Bing Webmaster Tools
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /api/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /api/
+
+# Sitemap oficial
 Sitemap: https://novaventanasypuertas.com/sitemap.xml
 
-# Contexto estructurado para Inteligencia Artificial y LLMs (ChatGPT, Claude, Perplexity, Gemini)
+# Contexto estructurado para Inteligencia Artificial y LLMs (GEO / AIO)
 # https://novaventanasypuertas.com/llms.txt
+# https://novaventanasypuertas.com/llms-full.txt

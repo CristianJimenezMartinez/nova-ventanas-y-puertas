@@ -34,14 +34,14 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     slug: 'ventanas-pvc-passivhaus',
     categoryBadge: 'SISTEMA TERMOACÚSTICO CLASE A',
     normativeBadge: 'UNE-EN 12608 CLASE A · CTE DB-HE1 · PASSIVHAUS',
-    metaTitle: 'Ventanas de PVC Passivhaus en Murcia y Alicante | NOVA THERM 82',
-    metaDescription: 'Fabricación e instalación de ventanas de PVC Clase A Passivhaus en Murcia y Alicante. Serie NOVA THERM 82 con 7 cámaras, triple junta EPDM, Uw desde 0.72 W/m²K y 47 dB.',
+    metaTitle: 'Ventanas de PVC Passivhaus en Murcia y Alicante | NOVA Revolution 82',
+    metaDescription: 'Ventanas de PVC Clase A en Murcia y Alicante: 4 series NOVA (Revolution 82, Elite Plus 70, Lux 70 y Protec 72), triple vidrio Argón 95%, Uw desde 0,72 W/m²K y 47 dB.',
     h1: 'Ventanas de PVC Clase A Passivhaus en Murcia y Alicante',
-    subtitle: 'Hermeticidad extrema, soldadura invisible en esquina y el menor coeficiente de transmitancia térmica del mercado para viviendas de consumo casi nulo (ECCN).',
+    subtitle: '4 sistemas propios (Revolution 82, Elite Plus 70, Lux 70 y Protec 72) con triple acristalamiento Argón 95%, intercalario Warm Edge curvado, soldadura invisible y opción de recubrimiento exterior de aluminio.',
     heroImage: 'assets/images/material-pvc.jpg',
     introParagraphs: [
-      'La serie propia NOVA THERM 82 Triple Junta representa la cumbre en aislamiento térmico y acústico en carpintería de PVC. Extruida exclusivamente con espesor de pared exterior Clase A (≥ 3.0 mm según norma europea UNE-EN 12608), garantiza una estabilidad estructural inalterable frente a la radiación solar del sureste español.',
-      'Gracias a su arquitectura multicámara de 82 mm de profundidad, triple junta central de estanqueidad en EPDM y acristalamientos triples con cámara de gas Argón, reduce hasta un 68% las pérdidas energéticas de la vivienda y bloquea el ruido urbano hasta 47 dB.'
+      'La gama de ventanas de PVC NOVA abarca cuatro series diseñadas para cada necesidad constructiva: NOVA Revolution 82 (7/6 cámaras, triple junta, Uf 1,0 W/m²K, Clase A++), NOVA Elite Plus 70 (hoja desplazada de diseño, Clase A+), NOVA Lux 70 (versatilidad vivienda y comercio, Clase A+) y NOVA Protec 72 (óptima rentabilidad en obra nueva y promociones B2B, Clase A).',
+      'Gracias a su fabricación automatizada con triple acristalamiento de hasta 52 mm relleno de gas Argón al 95% (Ug desde 0,50 W/m²K), intercalario térmico curvado Warm Edge y herrajes RC1–RC3 con ventilación paralela segura de 6 mm, reducen hasta un 75% la pérdida energética por vidrio y bloquean hasta 47 dB de ruido exterior.'
     ],
     specs: [
       { label: 'TRANSMITANCIA TÉRMICA', value: 'Uw desde 0.72 W/m²K', highlight: true },
@@ -65,10 +65,10 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
         description: 'Sus valores certificados Uw permiten reducir más de un 30% la demanda energética global de la vivienda con Marcado CE oficial.'
       }
     ],
-    recommendedSeriesCode: 'SERIE 01 · PVC PASSIVHAUS',
-    recommendedSeriesName: 'NOVA THERM 82 Triple Junta',
-    catalogDownloadUrl: '/catalogs/NOVA_Catalogo_Maestro_Sistemas_ES.pdf',
-    catalogTitle: 'Catálogo General de Sistemas Arquitectónicos NOVA (98 págs.)',
+    recommendedSeriesCode: 'GAMA PVC NOVA · 70 MM A 82 MM (CLASE A A A++)',
+    recommendedSeriesName: 'NOVA REVOLUTION 82 · ELITE PLUS 70 · LUX 70 · PROTEC 72',
+    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
         question: '¿Se amarillea o deforma el PVC con el sol de Murcia y Alicante?',
@@ -119,8 +119,8 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'SERIE 02 · ALUMINIO HOJA OCULTA',
     recommendedSeriesName: 'NOVA ALU MINIMAL 75 RPT',
-    catalogDownloadUrl: '/catalogs/NOVA_Catalogo_Maestro_Sistemas_ES.pdf',
-    catalogTitle: 'Catálogo General de Sistemas Arquitectónicos NOVA (98 págs.)',
+    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
         question: '¿Produce condensación una ventana de aluminio moderna con RPT de 35 mm?',
@@ -171,8 +171,8 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'SERIE 05 · PUERTAS ARQUITECTÓNICAS',
     recommendedSeriesName: 'NOVA SHIELD Pivot & Acorazada RC3',
-    catalogDownloadUrl: '/catalogs/NOVA_Catalogo_Puertas_Seguridad_ES.pdf',
-    catalogTitle: 'Colección de Puertas de Entrada y Paneles Enrasados (133 págs.)',
+    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogTitle: 'Catálogo General NOVA — Puertas de Entrada, Seguridad y Accesos (72 págs.)',
     faqs: [
       {
         question: '¿Es tan hermética una puerta pivotante como una puerta abatible tradicional?',
@@ -202,7 +202,7 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     specs: [
       { label: 'NUDO CENTRAL MINIMALISTA', value: 'Solo 25 mm vistos', highlight: true },
       { label: 'SOLERA INFERIOR', value: '100% Empotrada a Cota Cero' },
-      { label: 'CAPACIDAD POR HOJA', value: 'Hasta 400 kg (Manual/Motor)' },
+      { label: 'CAPACIDAD POR HOJA', value: 'Hasta 600 kg Alu · 6,0×2,7 m PVC' },
       { label: 'TRANSMITANCIA TÉRMICA', value: 'Uw desde 0.95 W/m²K' },
       { label: 'RESISTENCIA AL VIENTO', value: 'Clase C5 (UNE-EN 12210)' },
       { label: 'APERTURA EN ESQUINA', value: 'Encuentro a 90° libre de poste' }
@@ -221,10 +221,10 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
         description: 'Cierres multipunto tipo gancho de acero inoxidable combinados con vidrios laminados de seguridad 6+6.2 con control solar.'
       }
     ],
-    recommendedSeriesCode: 'SERIE 03 · CORREDERA ELEVABLE COTA CERO',
-    recommendedSeriesName: 'NOVA HORIZON LIFT Cota Cero',
-    catalogDownloadUrl: '/catalogs/NOVA_Catalogo_Maestro_Sistemas_ES.pdf',
-    catalogTitle: 'Catálogo General de Sistemas Arquitectónicos NOVA (98 págs.)',
+    recommendedSeriesCode: 'SERIE PORTAL ELEVABLE · ALUMINIO & PVC',
+    recommendedSeriesName: 'NOVA HORIZON LIFT Aluminio · NOVA MOTION 82 MAX PVC',
+    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
         question: '¿Puede entrar agua de lluvia al estar el carril empotrado a cota cero?',
@@ -327,8 +327,8 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'INGENIERÍA LOCAL · REGIÓN DE MURCIA',
     recommendedSeriesName: 'Gama Completa NOVA · PVC, Aluminio RPT, Mixto y Puertas RC3',
-    catalogDownloadUrl: '/catalogs/NOVA_Catalogo_Maestro_Sistemas_ES.pdf',
-    catalogTitle: 'Catálogo General de Sistemas Arquitectónicos NOVA (98 págs.)',
+    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
         question: '¿Puedo visitar el Showroom de NOVA en Molina de Segura (Murcia)?',
@@ -346,7 +346,7 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     slug: 'ventanas-y-puertas-alicante',
     categoryBadge: 'PROYECTOS EN ALICANTE Y COSTA BLANCA',
     normativeBadge: 'QUALICOAT SEASIDE · CONTROL SOLAR · COSTA BLANCA',
-    metaTitle: 'Ventanas, Puertas Pivotantes y Cerramientos en Alicante y Costa Blanca | NOVA',
+    metaTitle: 'Ventanas, Puertas y Cerramientos en Alicante y Costa Blanca | NOVA',
     metaDescription: 'Instalación de ventanas de PVC Passivhaus, carpintería de aluminio RPT con protección marina Qualicoat Seaside, puertas pivotantes RC3 y correderas en Alicante y Costa Blanca.',
     h1: 'Carpintería Arquitectónica de Ventanas y Puertas en Alicante y Costa Blanca',
     subtitle: 'Sistemas de alta gama con protección anticorrosión marina Qualicoat Seaside, aislamiento acústico superior y grandes formatos para villas y viviendas en toda la provincia de Alicante.',
@@ -379,8 +379,8 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'ESPECIAL COSTA BLANCA · ALICANTE',
     recommendedSeriesName: 'NOVA HORIZON LIFT + NOVA ALU MINIMAL 75 Seaside',
-    catalogDownloadUrl: '/catalogs/NOVA_Carta_Acabados_Folios_ES.pdf',
-    catalogTitle: 'Carta Técnica de Acabados, Folios y Anodizados Seaside (16 págs.)',
+    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
         question: '¿Qué material es más recomendable cerca del mar en Alicante: PVC o Aluminio Seaside?',
@@ -431,8 +431,8 @@ export const SEO_LANDING_PAGES: SeoLandingPageData[] = [
     ],
     recommendedSeriesCode: 'MÁXIMA BONIFICACIÓN FISCAL · ECCN',
     recommendedSeriesName: 'NOVA THERM 82 (Uw 0.72) & NOVA ALU MINIMAL 75 (Uw 0.88)',
-    catalogDownloadUrl: '/catalogs/NOVA_Catalogo_Maestro_Sistemas_ES.pdf',
-    catalogTitle: 'Catálogo General de Sistemas Arquitectónicos NOVA (98 págs.)',
+    catalogDownloadUrl: '/catalogs/Catalogo_NOVA_Ventanas_y_Puertas_ES.pdf',
+    catalogTitle: 'Catálogo General NOVA — Sistemas de Ventanas y Puertas Premium (72 págs.)',
     faqs: [
       {
         question: '¿Qué requisito es imprescindible antes de desmontar las ventanas viejas?',

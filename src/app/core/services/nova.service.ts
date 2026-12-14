@@ -8,10 +8,18 @@ import {
   NovaTechnicalSeries,
   NovaPdfCatalog,
   NovaTechnicalFaq,
-  WebLeadSubmission
+  WebLeadSubmission,
+  CatalogPvcComparisonRow,
+  CatalogGlazingSpec,
+  CatalogInnovationFeature,
+  CatalogFinishOption
 } from '../models/nova.model';
 import {
+  NOVA_FINISHES_DATA,
+  NOVA_GLAZING_SPECS_DATA,
+  NOVA_INNOVATION_FEATURES_DATA,
   NOVA_PDF_CATALOGS_DATA,
+  NOVA_PVC_COMPARISON_DATA,
   NOVA_RECOMMENDATIONS_MAP,
   NOVA_TECHNICAL_FAQS_DATA,
   NOVA_TECHNICAL_SERIES_DATA
@@ -104,6 +112,10 @@ export class NovaService {
   ];
 
   readonly technicalSeries: NovaTechnicalSeries[] = NOVA_TECHNICAL_SERIES_DATA;
+  readonly pvcComparison: CatalogPvcComparisonRow[] = NOVA_PVC_COMPARISON_DATA;
+  readonly glazingSpecs: CatalogGlazingSpec[] = NOVA_GLAZING_SPECS_DATA;
+  readonly innovationFeatures: CatalogInnovationFeature[] = NOVA_INNOVATION_FEATURES_DATA;
+  readonly finishes: CatalogFinishOption[] = NOVA_FINISHES_DATA;
   readonly pdfCatalogs: NovaPdfCatalog[] = NOVA_PDF_CATALOGS_DATA;
   readonly technicalFaqs: NovaTechnicalFaq[] = NOVA_TECHNICAL_FAQS_DATA;
 

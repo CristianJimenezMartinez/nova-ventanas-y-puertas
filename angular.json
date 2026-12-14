@@ -35,6 +35,7 @@
               "src/sitemap.xml",
               "src/humans.txt",
               "src/llms.txt",
+              "src/llms-full.txt",
               "src/.htaccess",
               "src/assets"
             ],

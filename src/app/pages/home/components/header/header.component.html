@@ -20,9 +20,10 @@
     <nav class="nova-nav" aria-label="Navegación principal">
       <button type="button" class="nav-item" (click)="scrollToSection('soluciones')">SOLUCIONES</button>
       <button type="button" class="nav-item" (click)="scrollToSection('materiales')">MATERIALES</button>
-      <button type="button" class="nav-item" (click)="scrollToSection('sistemas')">SISTEMAS</button>
+      <a routerLink="/catalogo" class="nav-item">CATÁLOGO</a>
       <button type="button" class="nav-item" (click)="scrollToSection('proyectos')">PROYECTOS</button>
       <button type="button" class="nav-item" (click)="scrollToSection('showroom')">SHOWROOM</button>
+      <a routerLink="/profesionales-b2b" class="nav-item nav-item--accent">B2B</a>
     </nav>
 
     <!-- Acciones CTA + Acceso Área Profesional (/portal) -->
@@ -70,10 +71,10 @@
             <span class="link-num tabular-nums">02</span>
             <span class="link-label">MATERIALES</span>
           </button>
-          <button type="button" class="menu-link" (click)="scrollToSection('sistemas')">
+          <a routerLink="/catalogo" class="menu-link" (click)="closeMobileMenu()">
             <span class="link-num tabular-nums">03</span>
-            <span class="link-label">SISTEMAS &amp; CATÁLOGOS</span>
-          </button>
+            <span class="link-label">CATÁLOGO COMPLETO (18)</span>
+          </a>
           <button type="button" class="menu-link" (click)="scrollToSection('proyectos')">
             <span class="link-num tabular-nums">04</span>
             <span class="link-label">PROYECTOS</span>
@@ -82,8 +83,12 @@
             <span class="link-num tabular-nums">05</span>
             <span class="link-label">SHOWROOM</span>
           </button>
-          <a routerLink="/portal" rel="nofollow" class="menu-link menu-link--portal" (click)="closeMobileMenu()">
+          <a routerLink="/profesionales-b2b" class="menu-link" (click)="closeMobileMenu()">
             <span class="link-num tabular-nums">06</span>
+            <span class="link-label">EMPRESAS &amp; PROFESIONALES B2B</span>
+          </a>
+          <a routerLink="/portal" rel="nofollow" class="menu-link menu-link--portal" (click)="closeMobileMenu()">
+            <span class="link-num tabular-nums">07</span>
             <span class="link-label">ÁREA PROFESIONAL · PORTAL CRM</span>
           </a>
         </div>

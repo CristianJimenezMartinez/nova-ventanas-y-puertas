@@ -1,0 +1,123 @@
+<!-- 1. TABLA COMPARATIVA DE LOS 4 SISTEMAS DE VENTANAS PVC NOVA -->
+<section class="cat-spec-block" aria-labelledby="pvc-table-title">
+  <div class="container">
+    <div class="cat-block-head">
+      <span class="label-tracked">COMPARATIVA OFICIAL · PERFILERÍA MULTICÁMARA PVC</span>
+      <h2 id="pvc-table-title" class="cat-block-title">SISTEMAS DE VENTANAS PVC NOVA (70 MM A 82 MM)</h2>
+      <p class="cat-block-sub">
+        Todas nuestras series de PVC ofrecen 40 años de durabilidad estimada, refuerzo de acero galvanizado, gas Argón al 95% y herraje perimetral antirrobo RC1–RC3.
+      </p>
+    </div>
+
+    <p class="cat-swipe-hint">DESLIZA LA TABLA LATERALMENTE PARA VER TODAS LAS COLUMNAS →</p>
+    <div class="cat-table-wrap">
+      <table class="cat-table tabular-nums">
+        <thead>
+          <tr>
+            <th scope="col">Serie NOVA</th>
+            <th scope="col">Cámaras</th>
+            <th scope="col">Profundidad</th>
+            <th scope="col">Juntas</th>
+            <th scope="col">Triple Vidrio</th>
+            <th scope="col">Transmitancia Uf</th>
+            <th scope="col">Clase</th>
+            <th scope="col">Recubrimiento Alu / Diseño</th>
+            <th scope="col">Aplicación Recomendada</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of pvcComparison; track row.model) {
+            <tr>
+              <th scope="row" class="cat-table__model">{{ row.model }}</th>
+              <td>{{ row.chambers }}</td>
+              <td>{{ row.depthMm }}</td>
+              <td>{{ row.seals }}</td>
+              <td>{{ row.glazingMm }}</td>
+              <td class="cat-table__accent">{{ row.ufValue }}</td>
+              <td><span class="cat-class-pill">{{ row.energyClass }}</span></td>
+              <td>{{ row.aluCladding }}</td>
+              <td>{{ row.idealUse }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 2. ACRISTALAMIENTO TRIPLE CON GAS ARGÓN AL 95% -->
+<section class="cat-spec-block" aria-labelledby="glazing-title">
+  <div class="container">
+    <div class="cat-block-head">
+      <span class="label-tracked">EL 80% DE LA SUPERFICIE DE LA VENTANA · GAS ARGÓN 95%</span>
+      <h2 id="glazing-title" class="cat-block-title">TRIPLE ACRISTALAMIENTO Y VIDRIOS ESPECIALES</h2>
+      <p class="cat-block-sub">
+        Fabricación automatizada con corte láser, intercalario térmico curvado continuo Warm Edge y rellenado de gas Argón al 95% para máxima retención térmica y acústica.
+      </p>
+    </div>
+
+    <div class="cat-cards-3">
+      @for (glass of glazingSpecs; track glass.id) {
+        <article class="cat-info-card">
+          <div class="cat-info-card__top">
+            <span class="cat-kicker">{{ glass.code }}</span>
+            <strong class="cat-metric tabular-nums">{{ glass.ugValue }}</strong>
+          </div>
+          <h3 class="cat-info-card__title tabular-nums">{{ glass.title }}</h3>
+          <p class="cat-info-card__text">{{ glass.composition }}</p>
+          <p class="cat-info-card__hl">✦ {{ glass.highlight }}</p>
+          <p class="cat-info-card__app"><strong>Aplicación:</strong> {{ glass.application }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- 3. INNOVACIÓN: HERRAJES, VENTILACIÓN RC2, DOMÓTICA Y CONTROL DE ACCESO -->
+<section class="cat-spec-block" aria-labelledby="innovation-title">
+  <div class="container">
+    <div class="cat-block-head">
+      <span class="label-tracked">INGENIERÍA EXCLUSIVA NOVA · SEGURIDAD Y SMART HOME</span>
+      <h2 id="innovation-title" class="cat-block-title">HERRAJES, VENTILACIÓN PARALELA RC2 Y CONTROL DE ACCESOS</h2>
+    </div>
+
+    <div class="cat-cards-3">
+      @for (inn of innovationFeatures; track inn.id) {
+        <article class="cat-info-card">
+          <div class="cat-info-card__top">
+            <span class="cat-kicker">{{ inn.kicker }}</span>
+            <span class="cat-class-pill tabular-nums">{{ inn.metric }}</span>
+          </div>
+          <h3 class="cat-info-card__title">{{ inn.title }}</h3>
+          <p class="cat-info-card__text">{{ inn.description }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- 4. CARTA DE ACABADOS, FOLIADOS Y LACADOS -->
+<section class="cat-spec-block" aria-labelledby="finishes-title">
+  <div class="container">
+    <div class="cat-block-head">
+      <span class="label-tracked">PALETA ARQUITECTÓNICA · FOLIADOS, SPECTRAL Y RAL SEASIDE</span>
+      <h2 id="finishes-title" class="cat-block-title">CARTA DE ACABADOS Y TEXTURAS NOVA</h2>
+      <p class="cat-block-sub">
+        8 foliados estándar de alta resistencia UV, acabados ultramate NOVA Spectral, lacados marinos Qualicoat Seaside, carta RAL completa y opción bicolor exterior/interior.
+      </p>
+    </div>
+
+    <div class="cat-finishes-grid">
+      @for (fin of finishes; track fin.name) {
+        <div class="cat-finish-card">
+          <span class="cat-finish-swatch" [style.background]="fin.swatchHex" aria-hidden="true"></span>
+          <div class="cat-finish-body">
+            <span class="cat-kicker">{{ fin.family === 'FOLIADO' ? 'FOLIADO ESTÁNDAR' : 'ARQUITECTÓNICO' }}</span>
+            <strong class="cat-finish-name">{{ fin.name }}</strong>
+            <span class="cat-finish-detail">{{ fin.detail }}</span>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

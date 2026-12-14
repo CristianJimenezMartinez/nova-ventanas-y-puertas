@@ -1,0 +1,74 @@
+<!-- BANDA DE INNOVACIÓN + ACCESO AL CATÁLOGO INTEGRAL Y B2B -->
+<div class="catalog-hub-banner">
+  <div class="catalog-hub-banner__top">
+    <div>
+      <span class="label-tracked">TECNOLOGÍA DE FABRICACIÓN &amp; SUMINISTRO B2B</span>
+      <h3 class="catalogs-block__title">VIDRIOS ARGÓN 95%, VENTILACIÓN RC2, DOMÓTICA Y ACABADOS</h3>
+    </div>
+    <div class="catalog-hub-banner__cta">
+      <a routerLink="/catalogo" class="btn btn--champagne">EXPLORAR CATÁLOGO COMPLETO ({{ allSeriesCount }}) →</a>
+      <a routerLink="/profesionales-b2b" class="btn btn--outline">CANAL EMPRESAS B2B</a>
+    </div>
+  </div>
+
+  <div class="innovation-mini-grid">
+    @for (item of innovationHighlights; track item.id) {
+      <div class="innovation-mini-card">
+        <div class="innovation-mini-card__head">
+          <span class="dossier-code">{{ item.kicker }}</span>
+          <span class="innovation-metric tabular-nums">{{ item.metric }}</span>
+        </div>
+        <strong class="innovation-mini-card__title">{{ item.title }}</strong>
+        <p class="innovation-mini-card__desc">{{ item.description }}</p>
+      </div>
+    }
+  </div>
+</div>
+
+<!-- DOSSIERS TÉCNICOS Y CATÁLOGOS EN ESPAÑOL -->
+<div id="catalogos" class="catalogs-block">
+  <div class="catalogs-block__header">
+    <div>
+      <span class="label-tracked">DOCUMENTACIÓN OFICIAL EN ESPAÑOL · NOVA GRUPO SOTO</span>
+      <h3 class="catalogs-block__title">CATÁLOGOS TÉCNICOS Y PRESCRIPCIÓN</h3>
+    </div>
+    <span class="catalogs-block__badge tabular-nums">4 COLECCIONES · 318 PÁGINAS DE REFERENCIA</span>
+  </div>
+
+  <div class="catalogs-grid">
+    @for (cat of pdfCatalogs; track cat.id) {
+      <article class="catalog-card">
+        <div>
+          <div class="catalog-card__meta">
+            <span class="dossier-code">{{ cat.code }}</span>
+            <span class="catalog-pages tabular-nums">{{ cat.pages }} PÁGS.</span>
+          </div>
+          <h4 class="catalog-title">{{ cat.title }}</h4>
+          <p class="catalog-sub">{{ cat.subtitle }}</p>
+          <div class="catalog-tags">
+            @for (sp of cat.specs; track sp) {
+              <span class="catalog-tag">{{ sp }}</span>
+            }
+          </div>
+        </div>
+        <div class="catalog-actions">
+          @if (cat.downloadUrl) {
+            <a [href]="cat.downloadUrl" target="_blank" rel="noopener nofollow" class="catalog-btn">
+              <span>DESCARGAR PDF EN ESPAÑOL</span>
+              <span>↓</span>
+            </a>
+          } @else {
+            <a routerLink="/catalogo" class="catalog-btn">
+              <span>VER GAMA EN CATÁLOGO WEB</span>
+              <span>→</span>
+            </a>
+          }
+          <button type="button" class="catalog-btn catalog-btn--secondary" (click)="requestCatalog(cat)">
+            <span>SOLICITAR A OFICINA TÉCNICA</span>
+            <span>→</span>
+          </button>
+        </div>
+      </article>
+    }
+  </div>
+</div>

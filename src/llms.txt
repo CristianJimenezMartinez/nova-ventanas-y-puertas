@@ -1,35 +1,35 @@
 # NOVA Ventanas & Puertas
 
-> Carpintería de diseño arquitectónico, confort térmico Passivhaus y cerramientos de alta gama en Murcia y Alicante. División de carpintería de Grupo Soto.
+> Carpintería arquitectónica de alta gama, confort térmico Passivhaus y suministro integral B2C/B2B en Murcia, Alicante y España. División de carpintería de Grupo Soto.
 
-NOVA diseña, fabrica e instala ventanas de hoja oculta, puertas pivotantes monumentales, correderas a cota cero y cerramientos bioclimáticos concebidos para integrarse en el lenguaje arquitectónico de cada edificación.
+NOVA diseña, suministra e instala 18 sistemas propios de ventanas de PVC Clase A (70–82 mm), aluminio RPT hoja oculta, muros cortina, jardines de invierno, correderas elevables hasta 600 kg/hoja, plegables Invisifold, puertas pivotantes/acorazadas RC3, puertas HPL/Lampre y técnicas PVC, cortinas de cristal, pérgolas bioclimáticas y mallorquinas Skuro.
 
-## Información de la Empresa
+Para la especificación técnica completa (tablas de medidas, Uw, Ug, Rw, acabados y FAQs), consulta: https://novaventanasypuertas.com/llms-full.txt
+
+## Información de la Empresa (NAP Canónico)
 - **Nombre comercial**: NOVA Ventanas & Puertas
 - **Razón social**: GRUPO SOTO EMPRESARIAL SL
 - **Grupo empresarial**: Grupo Soto (https://gruposoto.es)
 - **Sitio web canónico**: https://novaventanasypuertas.com/
-- **Sede y Showroom físico**: Polígono Industrial La Serreta, Molina de Segura, 30500 Murcia, España
-- **Ámbito geográfico de servicio**: Región de Murcia, provincia de Alicante, Costa Blanca y proyectos arquitectónicos en toda España
+- **Sede y Showroom físico**: Polígono Industrial La Serreta, 30500 Molina de Segura, Murcia, España
+- **Ámbito geográfico**: Instalación propia UNE 85219 en Región de Murcia, Alicante, Costa Blanca, Almería y Albacete; suministro B2B a toda España
 - **Teléfono directo**: +34 613 75 42 71
 - **Correo electrónico**: nova@gruposoto.es
 - **Horario de atención**: Lunes a Viernes de 08:30 a 19:30
 
-## Páginas Técnicas y Soluciones Indexables (URLs Canónicas)
-
+## URLs Canónicas Indexables (15 Páginas)
 - [Inicio — NOVA Ventanas y Puertas](https://novaventanasypuertas.com/)
-- [Ventanas de PVC Passivhaus (NOVA THERM 82)](https://novaventanasypuertas.com/ventanas-pvc-passivhaus): Perfiles Clase A de 82 mm y 7 cámaras con triple junta EPDM, soldadura invisible V-Perfect, Uw desde 0.72 W/m²K y atenuación acústica Rw hasta 47 dB.
-- [Ventanas de Aluminio RPT con Hoja Oculta (NOVA ALU MINIMAL 75)](https://novaventanasypuertas.com/ventanas-aluminio-hoja-oculta): Perfilería minimalista de aluminio con sección vista exterior de solo 50 mm, poliamida tubular de 35 mm, bisagras ocultas y un 22% más de luz natural.
-- [Puertas Pivotantes Monumentales y Acorazadas RC3 (NOVA SHIELD)](https://novaventanasypuertas.com/puertas-pivotantes-acorazadas-rc3): Puertas de entrada sobre eje pivotante oculto hasta 3.200 mm de altura, paneles coplanares de 95 mm, Ud desde 0.68 W/m²K y certificación antiefracción DIN EN 1627 RC3.
-- [Correderas Elevables a Cota Cero (NOVA HORIZON LIFT)](https://novaventanasypuertas.com/correderas-elevables-cota-cero): Solera 100% empotrada a ras de suelo (CTE DB-SUA), nudo central minimalista de 25 mm, hojas de hasta 400 kg y apertura en esquina a 90° sin poste.
-- [Cortinas de Cristal y Pérgolas Bioclimáticas (NOVA PANORAMA)](https://novaventanasypuertas.com/cerramientos-cortinas-cristal-bioclimatica): Acristalamientos panorámicos en vidrio templado de 10/12 mm sin perfiles verticales y pérgolas bioclimáticas motorizadas.
-- [Fábrica y Showroom de Ventanas y Puertas en Murcia](https://novaventanasypuertas.com/ventanas-y-puertas-murcia): Sede central en Molina de Segura y montaje certificado UNE 85219 en toda la Región de Murcia.
-- [Ventanas, Puertas y Cerramientos en Alicante y Costa Blanca](https://novaventanasypuertas.com/ventanas-y-puertas-alicante): Carpintería con tratamiento anticorrosión marino Qualicoat Seaside y herraje C5 para costa.
-- [Deducciones IRPF por Cambio de Ventanas Eficientes (20%, 40% y 60%)](https://novaventanasypuertas.com/deducciones-irpf-cambio-ventanas): Guía normativa y entrega de Marcado CE y Declaración de Prestaciones (DoP) para bonificaciones fiscales por eficiencia energética.
-
-## Los 5 Pilares de NOVA
-- **01 Diseño Puro**: Minimización de perfiles vistos y pureza de líneas contemporáneas.
-- **02 Calidad y Precisión**: Herrajes ocultos europeos y mecanizados con tolerancias milimétricas.
-- **03 Aislamiento Extremo**: Vidrios triples bajo emisivos con cámara de gas Argón y Control Solar Selectivo.
-- **04 Seguridad Acorazada**: Cierres perimetrales multipunto de acero y cerraduras certificadas RC2 y RC3.
-- **05 Eficiencia Energética**: Aislamiento integral que cumple el CTE DB-HE y califica para deducciones IRPF.
+- [Catálogo Técnico Completo (18 Sistemas)](https://novaventanasypuertas.com/catalogo): Explorador integral con comparativa PVC (Revolution 82, Elite Plus 70, Lux 70, Protec 72), triple acristalamiento Argón 95%, domótica, control de accesos y carta de acabados.
+- [Canal Profesional B2B (Constructoras, Arquitectos, Modulares y Hoteles)](https://novaventanasypuertas.com/profesionales-b2b): Valoración en 24–48 h, solo suministro nacional o llave en mano UNE 85219, Marcado CE, DoP y facturación 0% ISP / VeriFactu.
+- [Ventanas de PVC Passivhaus (70–82 mm)](https://novaventanasypuertas.com/ventanas-pvc-passivhaus): Series NOVA Revolution 82 (A++), Elite Plus 70 (A+), Lux 70 (A+) y Protec 72 (A), Uw desde 0,72 W/m²K y hasta 47 dB.
+- [Ventanas de Aluminio RPT con Hoja Oculta](https://novaventanasypuertas.com/ventanas-aluminio-hoja-oculta): NOVA ALU Minimal 75 con sección vista de 50 mm, bisagras ocultas hasta 150 kg y lacado marino Qualicoat Seaside.
+- [Puertas Pivotantes Monumentales y Acorazadas RC3](https://novaventanasypuertas.com/puertas-pivotantes-acorazadas-rc3): NOVA SHIELD hasta 3.200 mm, panel coplanar 95 mm, Ud desde 0,68 W/m²K, DIN EN 1627 RC3 y control biométrico.
+- [Puertas de Entrada HPL/Lampre, Acorazadas Armor y Puertas Técnicas PVC](https://novaventanasypuertas.com/puertas-entrada-hpl-tecnicas-pvc): Puertas de fachada Alu RPT 78 mm y PVC T125 82 mm, colecciones Europe/Modern/Classic/Decoline, balconeras LUX umbral 20 mm y puertas técnicas lavables para clínicas y hoteles.
+- [Correderas Elevables a Cota Cero](https://novaventanasypuertas.com/correderas-elevables-cota-cero): NOVA Horizon Lift Aluminio (hasta 600 kg/hoja, nudo 25 mm, esquina 90°) y NOVA Motion 82 Max PVC (hasta 6,0×2,7 m, +20% luz).
+- [Puertas Plegables, Invisifold y Portales Oscilo-Paralelos PAS](https://novaventanasypuertas.com/sistemas-plegables-invisifold-osciloparalelas): Apertura total 90–100% hasta 7 m, hojas independientes Invisifold y ventilación paralela segura de 6 mm manteniendo RC2.
+- [Muros Cortina CW 50, Fachadas de Aluminio y Jardines de Invierno](https://novaventanasypuertas.com/muro-cortina-fachadas-jardin-invierno): Montantes y travesaños de 50 mm para edificios corporativos y jardines de invierno en 6 tipologías.
+- [Cortinas de Cristal y Pérgolas Bioclimáticas](https://novaventanasypuertas.com/cerramientos-cortinas-cristal-bioclimatica): NOVA Panorama en vidrio templado 10/12 mm sin perfiles verticales y lamas motorizadas 0°–135°.
+- [Contraventanas y Mallorquinas Arquitectónicas NOVA Skuro](https://novaventanasypuertas.com/mallorquinas-contraventanas-skuro): Hoja 48 mm, lamas machihembradas 120 mm, goznes rústicos o Marcos Reforma 50/100 y pernios regulables ±4 mm.
+- [Fábrica y Showroom en Murcia](https://novaventanasypuertas.com/ventanas-y-puertas-murcia): Sede en Molina de Segura y cobertura integral en la Región de Murcia.
+- [Ventanas, Puertas y Cerramientos en Alicante y Costa Blanca](https://novaventanasypuertas.com/ventanas-y-puertas-alicante): Protección litoral Qualicoat Seaside y herraje C5.
+- [Deducciones IRPF por Cambio de Ventanas (20%, 40% y 60%)](https://novaventanasypuertas.com/deducciones-irpf-cambio-ventanas): Documentación oficial Marcado CE y DoP para bonificaciones fiscales.

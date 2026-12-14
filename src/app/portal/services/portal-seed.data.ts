@@ -247,6 +247,19 @@ export const INITIAL_WAREHOUSE_ORDERS: WarehouseOrder[] = [];
 
 export const INITIAL_EMAIL_ACCOUNTS: EmailAccountConfig[] = [
   {
+    id: 'mail-nova-soto',
+    aliasName: 'NOVA Ventanas & Puertas · Comercial y Oficina Técnica',
+    emailAddress: 'nova@gruposoto.es',
+    department: 'PRESUPUESTOS',
+    smtpHost: 'smtp.ionos.es',
+    smtpPort: 587,
+    imapHost: 'imap.ionos.es',
+    imapPort: 993,
+    useTls: true,
+    status: 'CONECTADO_OK',
+    signatureHtml: 'NOVA Ventanas & Puertas · GRUPO SOTO EMPRESARIAL SL · +34 613 75 42 71 · nova@gruposoto.es'
+  },
+  {
     id: 'mail-gerencia-soto',
     aliasName: 'Gerencia General · Grupo Soto',
     emailAddress: 'gerencia@gruposoto.es',

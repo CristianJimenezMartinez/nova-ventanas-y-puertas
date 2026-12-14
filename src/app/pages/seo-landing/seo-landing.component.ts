@@ -7,6 +7,7 @@ import { FooterComponent } from '../home/components/footer/footer.component';
 import { SeoLocalSectionComponent } from './seo-local-section/seo-local-section.component';
 import { SeoService } from '../../core/services/seo.service';
 import { SeoLandingEnriched } from '../../core/services/seo-local-content.data';
+
 type SeoLandingPageData = SeoLandingEnriched;
 
 @Component({
@@ -29,14 +30,13 @@ export class SeoLandingComponent implements OnInit {
   private readonly seoService = inject(SeoService);
 
   readonly pageData = signal<SeoLandingPageData | null>(null);
-  readonly openFaqIndex = signal<number>(0);
 
   readonly relatedPages = computed<SeoLandingPageData[]>(() => {
     const current = this.pageData();
     if (!current) {
       return [];
     }
-    return this.seoService.landingPages.filter(p => p.slug !== current.slug).slice(0, 6);
+    return this.seoService.landingPages.filter(p => p.slug !== current.slug).slice(0, 5);
   });
 
   ngOnInit(): void {
@@ -48,7 +48,6 @@ export class SeoLandingComponent implements OnInit {
         return;
       }
       this.pageData.set(found);
-      this.openFaqIndex.set(0);
       this.seoService.applyLandingSeo(found);
       if (typeof window !== 'undefined') {
         window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
@@ -56,15 +55,8 @@ export class SeoLandingComponent implements OnInit {
     });
   }
 
-  toggleFaq(idx: number): void {
-    this.openFaqIndex.set(this.openFaqIndex() === idx ? -1 : idx);
-  }
-
   scrollToConfigurator(): void {
-    const el = document.getElementById('configurador');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
-    }
+    document.getElementById('configurador')?.scrollIntoView({ behavior: 'smooth' });
   }
 
   openWhatsAppDirect(page: SeoLandingPageData): void {

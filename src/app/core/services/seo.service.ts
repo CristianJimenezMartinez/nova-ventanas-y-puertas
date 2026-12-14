@@ -3,11 +3,17 @@ import { Injectable, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { SeoLandingPageData } from './seo-pages.data';
 import { SeoLandingEnriched, getEnrichedLandingPages } from './seo-local-content.data';
+import { NOVA_TECHNICAL_FAQS_DATA, NOVA_TECHNICAL_SERIES_DATA } from './nova-catalog.data';
 
 const BASE_URL = 'https://novaventanasypuertas.com';
+const BUSINESS_ID = `${BASE_URL}/#business`;
 const DEFAULT_TITLE = 'NOVA | Ventanas, Puertas y Cerramientos de Diseño Arquitectónico';
 const DEFAULT_DESCRIPTION =
   'NOVA Ventanas & Puertas. Diseñamos espacios, creamos confort. Fabricación e instalación de ventanas de PVC Passivhaus, aluminio RPT de hoja oculta, puertas pivotantes RC3 y cerramientos a cota cero en Murcia y Alicante. Grupo Soto.';
+
+const CATALOG_TITLE = 'Catálogo Técnico NOVA | 18 Sistemas PVC, Aluminio, Puertas y B2B';
+const CATALOG_DESCRIPTION =
+  'Catálogo técnico completo de NOVA Ventanas & Puertas (Grupo Soto): 4 series PVC (70–82 mm), Aluminio RPT, Muros Cortina, Elevables hasta 600 kg, Plegables Invisifold, Puertas RC3/HPL/Técnicas y Skuro.';
 
 @Injectable({
   providedIn: 'root'
@@ -33,6 +39,11 @@ export class SeoService {
 
     if (!cleanPath) {
       this.applyHomeSeo();
+      return;
+    }
+
+    if (cleanPath === 'catalogo') {
+      this.applyCatalogSeo();
       return;
     }
 
@@ -63,6 +74,60 @@ export class SeoService {
     this.removeDynamicJsonLd();
   }
 
+  applyCatalogSeo(): void {
+    const canonicalUrl = `${BASE_URL}/catalogo`;
+    const imageUrl = `${BASE_URL}/assets/images/hero-architecture.jpg`;
+    this.title.setTitle(CATALOG_TITLE);
+    this.meta.updateTag({ name: 'description', content: CATALOG_DESCRIPTION });
+    this.setIndexFollowMeta();
+    this.updateOpenGraph(CATALOG_TITLE, CATALOG_DESCRIPTION, canonicalUrl, imageUrl);
+    this.setCanonicalLink(canonicalUrl);
+    this.injectJsonLd({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'NOVA Ventanas y Puertas', item: `${BASE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Catálogo Técnico Completo', item: canonicalUrl }
+          ]
+        },
+        {
+          '@type': 'CollectionPage',
+          '@id': `${canonicalUrl}#webpage`,
+          url: canonicalUrl,
+          name: CATALOG_TITLE,
+          description: CATALOG_DESCRIPTION,
+          isPartOf: { '@id': `${BASE_URL}/#website` },
+          about: { '@id': BUSINESS_ID },
+          mainEntity: {
+            '@type': 'ItemList',
+            numberOfItems: NOVA_TECHNICAL_SERIES_DATA.length,
+            itemListElement: NOVA_TECHNICAL_SERIES_DATA.map((s, idx) => ({
+              '@type': 'ListItem',
+              position: idx + 1,
+              item: {
+                '@type': 'Service',
+                name: s.name,
+                description: s.summary,
+                url: s.landingSlug ? `${BASE_URL}${s.landingSlug}` : canonicalUrl,
+                provider: { '@id': BUSINESS_ID }
+              }
+            }))
+          }
+        },
+        {
+          '@type': 'FAQPage',
+          mainEntity: NOVA_TECHNICAL_FAQS_DATA.map(faq => ({
+            '@type': 'Question',
+            name: faq.question,
+            acceptedAnswer: { '@type': 'Answer', text: faq.answer }
+          }))
+        }
+      ]
+    });
+  }
+
   applyLandingSeo(page: SeoLandingPageData): void {
     const canonicalUrl = `${BASE_URL}/${page.slug}`;
     const imageUrl = `${BASE_URL}/${page.heroImage.replace(/^\/+/, '')}`;
@@ -71,7 +136,56 @@ export class SeoService {
     this.setIndexFollowMeta();
     this.updateOpenGraph(page.metaTitle, page.metaDescription, canonicalUrl, imageUrl);
     this.setCanonicalLink(canonicalUrl);
-    this.injectLandingJsonLd(page, canonicalUrl, imageUrl);
+    this.injectJsonLd({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'NOVA Ventanas y Puertas', item: `${BASE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Catálogo Técnico', item: `${BASE_URL}/catalogo` },
+            { '@type': 'ListItem', position: 3, name: page.h1, item: canonicalUrl }
+          ]
+        },
+        {
+          '@type': 'WebPage',
+          '@id': `${canonicalUrl}#webpage`,
+          url: canonicalUrl,
+          name: page.metaTitle,
+          description: page.metaDescription,
+          speakable: {
+            '@type': 'SpeakableSpecification',
+            cssSelector: ['.seo-hero__title', '.seo-direct-answer']
+          }
+        },
+        {
+          '@type': 'Service',
+          '@id': `${canonicalUrl}#service`,
+          name: page.h1,
+          description: page.metaDescription,
+          url: canonicalUrl,
+          image: imageUrl,
+          brand: { '@type': 'Brand', name: 'NOVA Ventanas & Puertas' },
+          provider: {
+            '@type': 'HomeAndConstructionBusiness',
+            '@id': BUSINESS_ID,
+            name: 'NOVA Ventanas y Puertas — Grupo Soto',
+            telephone: '+34613754271',
+            email: 'nova@gruposoto.es',
+            url: `${BASE_URL}/`
+          },
+          areaServed: ['Murcia', 'Molina de Segura', 'Alicante', 'Costa Blanca', 'España']
+        },
+        {
+          '@type': 'FAQPage',
+          mainEntity: page.faqs.map(faq => ({
+            '@type': 'Question',
+            name: faq.question,
+            acceptedAnswer: { '@type': 'Answer', text: faq.answer }
+          }))
+        }
+      ]
+    });
   }
 
   private setIndexFollowMeta(): void {
@@ -108,46 +222,12 @@ export class SeoService {
     }
   }
 
-  private injectLandingJsonLd(page: SeoLandingPageData, canonicalUrl: string, imageUrl: string): void {
+  private injectJsonLd(payload: Record<string, unknown>): void {
     this.removeDynamicJsonLd();
     const script = this.doc.createElement('script');
     script.type = 'application/ld+json';
     script.id = 'nova-dynamic-jsonld';
-    script.text = JSON.stringify({
-      '@context': 'https://schema.org',
-      '@graph': [
-        {
-          '@type': 'BreadcrumbList',
-          itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'NOVA Ventanas y Puertas', item: `${BASE_URL}/` },
-            { '@type': 'ListItem', position: 2, name: page.h1, item: canonicalUrl }
-          ]
-        },
-        {
-          '@type': 'Service',
-          name: page.h1,
-          description: page.metaDescription,
-          url: canonicalUrl,
-          image: imageUrl,
-          brand: { '@type': 'Brand', name: 'NOVA Ventanas & Puertas' },
-          provider: {
-            '@type': 'HomeAndConstructionBusiness',
-            name: 'NOVA Ventanas y Puertas — Grupo Soto',
-            telephone: '+34613754271',
-            url: `${BASE_URL}/`
-          },
-          areaServed: ['Murcia', 'Molina de Segura', 'Alicante', 'Costa Blanca', 'España']
-        },
-        {
-          '@type': 'FAQPage',
-          mainEntity: page.faqs.map(faq => ({
-            '@type': 'Question',
-            name: faq.question,
-            acceptedAnswer: { '@type': 'Answer', text: faq.answer }
-          }))
-        }
-      ]
-    });
+    script.text = JSON.stringify(payload);
     this.doc.head.appendChild(script);
   }
 

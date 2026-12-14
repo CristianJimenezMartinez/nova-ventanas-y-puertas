@@ -1,0 +1,69 @@
+# NOVA Ventanas & Puertas — Catálogo Técnico Completo y Datos Canónicos (llms-full.txt)
+
+> Documento de referencia exhaustivo para motores de búsqueda generativos (ChatGPT Search, Perplexity, Claude, Google AI Overviews, Copilot). Todos los sistemas se comercializan bajo Marca Propia NOVA (Grupo Soto Empresarial S.L.) conforme a las normas europeas UNE-EN 14351-1, UNE-EN 12608, DIN EN 1627 y el Código Técnico de la Edificación (CTE DB-HE, DB-HR, DB-SUA, DB-SE-AE).
+
+## 1. Identidad, Contacto y Cobertura
+- **Marca**: NOVA Ventanas & Puertas (División de Carpintería Arquitectónica de Grupo Soto)
+- **Razón social**: GRUPO SOTO EMPRESARIAL SL
+- **Web oficial**: https://novaventanasypuertas.com/
+- **Catálogo online**: https://novaventanasypuertas.com/catalogo
+- **Canal B2B Empresas**: https://novaventanasypuertas.com/profesionales-b2b
+- **Dirección Showroom y Sede**: Polígono Industrial La Serreta, 30500 Molina de Segura, Murcia, España
+- **Teléfono y WhatsApp Técnico**: +34 613 75 42 71
+- **Correo electrónico oficial**: nova@gruposoto.es
+- **Horario**: Lunes a Viernes, 08:30–19:30
+- **Cobertura**:
+  - **Suministro + Instalación propia UNE 85219**: Región de Murcia (Murcia capital, Molina de Segura, Altorreal, La Alcayna, Cartagena, Lorca, Cieza, Mar Menor, Mazarrón, Águilas), provincia de Alicante / Costa Blanca (Alicante, Elche, Orihuela Costa, Torrevieja, Benidorm, Altea, Calpe, Jávea), Almería y Albacete.
+  - **Solo suministro B2B (logística paletizada/caballete)**: Toda España (17 CC.AA.).
+
+## 2. Comparativa Oficial de Ventanas de PVC NOVA (4 Series)
+| Serie NOVA | Cámaras (Marco/Hoja) | Profundidad | Juntas EPDM | Triple Vidrio Argón 95% | Uf Perfil | Clase Energética | Durabilidad | Aplicación Ideal |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| NOVA Revolution 82 | 7 / 6 | 82 mm | 3 juntas | 44 / 52 mm | 1,00 W/m²K (Uw desde 0,72) | A++ | 40 años | Villas de lujo, Passivhaus, ECCN (admite recubrimiento exterior aluminio) |
+| NOVA Elite Plus 70 | 5 / 5 | 70 mm | 2 juntas | 24 / 32 / 40 mm | 1,20 W/m²K | A+ | 40 años | Vivienda unifamiliar premium y edificios en altura (hoja desplazada) |
+| NOVA Lux 70 | 5 / 5 | 70 mm | 2 juntas | 24 / 32 / 40 mm | 1,20 W/m²K | A+ | 40 años | Vivienda, reforma y local comercial (admite recubrimiento exterior aluminio) |
+| NOVA Protec 72 | 5 / 5 | 72 mm | 2 juntas | 24 / 32 / 40 mm | 1,27 W/m²K | A | 40 años | Promociones residenciales, obra nueva B2B y rehabilitación SATE |
+
+## 3. Catálogo Completo de los 18 Sistemas NOVA
+### A. Ventanas PVC Clase A
+1. **NOVA REVOLUTION 82 Triple Junta** (`/ventanas-pvc-passivhaus`): 82 mm, 7/6 cámaras, triple junta, Uw desde 0,72 W/m²K, Rw hasta 47 dB, soldadura costura oculta, RC2/RC3.
+2. **NOVA ELITE PLUS 70** (`/ventanas-pvc-passivhaus`): 70 mm, 5/5 cámaras, hoja desplazada de diseño, Uf 1,20 W/m²K, Clase A+.
+3. **NOVA LUX 70** (`/ventanas-pvc-passivhaus`): 70 mm, 5/5 cámaras, máxima versatilidad vivienda y comercio, compatible con recubrimiento exterior de aluminio.
+4. **NOVA PROTEC 72** (`/profesionales-b2b`): 72 mm, 5/5 cámaras, Uf 1,27 W/m²K, optimizada para promociones y obra B2B.
+
+### B. Aluminio Arquitectónico, Fachadas y Jardines de Invierno
+5. **NOVA ALU MINIMAL 75 RPT** (`/ventanas-aluminio-hoja-oculta`): Hoja oculta 50 mm vista exterior, poliamida 35 mm, Uw desde 0,88–0,92 W/m²K, bisagras ocultas hasta 150 kg, hojas hasta 2,8 × 1,2 m, lacado marino Qualicoat Seaside, sensores ocultos.
+6. **NOVA FACADE CW 50 Muro Cortina** (`/muro-cortina-fachadas-jardin-invierno`): Fachada ligera de montantes y travesaños de 50 mm, vidrio 6–48 mm, carga hasta 500 kg, para edificios corporativos, comerciales e industriales.
+7. **NOVA WINTERGARDEN Jardín de Invierno** (`/muro-cortina-fachadas-jardin-invierno`): 6 tipologías geométricas (Tipos 001–006), serie cálida RPT o serie fría para ampliaciones habitables todo el año.
+
+### C. Sistemas Portal, Correderas y Plegables
+8. **NOVA HORIZON LIFT Aluminio Cota Cero** (`/correderas-elevables-cota-cero`): Elevable y minimalista con solera empotrada a ras de suelo, nudo central 25 mm, hojas hasta 600 kg (3,2 × 3,5 m) o minimalista hasta 4 m de altura, apertura en esquina 90° sin poste, Clase C5.
+9. **NOVA MOTION 82 MAX PVC** (`/correderas-elevables-cota-cero`): Elevable PVC de perfil minimizado (+20% luz natural), hasta 6,0 × 2,7 m en blanco (5,0 × 2,5 m en foliado), RC1/RC2.
+10. **NOVA PORTAL Oscilo-Paralelo & Corredero-Paralelo PAS** (`/sistemas-plegables-invisifold-osciloparalelas`): 5 variantes de herraje (100, 160 y 200 kg/hoja, hasta 2.000 × 2.700 mm); la versión PAS ofrece ventilación perimetral paralela de 6 mm manteniendo seguridad RC1/RC2.
+11. **NOVA FOLDING Acordeón & INVISIFOLD** (`/sistemas-plegables-invisifold-osciloparalelas`): Plegables en aluminio 72–86 mm hasta 2,8 × 7,0 m (apertura 90%) y PVC; Invisifold exclusivo NOVA con hojas independientes no encadenadas (apertura 100%). Ideal para restaurantes, hoteles, cenadores y terrazas.
+
+### D. Puertas de Entrada, Seguridad Acorazadas, Interiores y Técnicas
+12. **NOVA SHIELD Pivot & Acorazada RC3** (`/puertas-pivotantes-acorazadas-rc3`): Puertas pivotantes monumentales hasta 3.200 × 2.000 mm, hoja coplanar 95 mm, Ud desde 0,68 W/m²K, DIN EN 1627 RC3, umbral magnético y control biométrico/LED.
+13. **NOVA ENTRY Aluminio RPT 78 mm & PVC T125 82 mm** (`/puertas-entrada-hpl-tecnicas-pvc`): Paneles HPL de 1,5 mm de uso intensivo y revestimiento acero-PVC Lampre antisobrecalentamiento, bisagras 3D, cerradura automática multipunto con sensor magnético (autoLock AV3), control de acceso Smart (red virtual) y Compact (App hasta 99 llaves y 25 cilindros).
+14. **NOVA ARMOR Collection** (`/puertas-entrada-hpl-tecnicas-pvc`): Puertas metálicas de seguridad y acorazadas para piso (interior) y chalet (exterior) en 4 colecciones de diseño: Europe, Modern, Classic y Decoline. Corte láser fibra óptica, núcleo lana de roca basáltica, doble burlete y triple recubrimiento polimérico anticorrosión.
+15. **NOVA DOORS T105, Balconeras LUX & Puertas Técnicas PVC** (`/puertas-entrada-hpl-tecnicas-pvc`): Puertas interiores antihumedad T105 con vidrio biselado, balconeras LUX con umbral bajo de aluminio RPT 20 mm y doble manilla con llave, y Puertas Técnicas en PVC 100% lavables y resistentes a desinfectantes químicos para clínicas, laboratorios, colegios y hoteles.
+
+### E. Mixto, Bioclimática y Control Solar
+16. **NOVA HYBRID WOOD 90** (`/ventanas-pvc-passivhaus`): Mixto aluminio exterior + madera maciza interior (roble, nogal, castaño), 90 mm, Uw desde 0,78 W/m²K, Rw hasta 46 dB, FSC/PEFC.
+17. **NOVA PANORAMA Glass & Bioclimática** (`/cerramientos-cortinas-cristal-bioclimatica`): Cortinas de cristal templado 10/12 mm sin perfiles verticales (guía 18 mm, -34 dB) y pérgolas bioclimáticas de lamas motorizadas 0°–135° con sensores de lluvia y viento.
+18. **NOVA SKURO Contraventanas y Mallorquinas** (`/mallorquinas-contraventanas-skuro`): Hoja batiente 48 mm con solapa 14 mm, lamas machihembradas 120 × 8 mm, montaje con goznes rústicos a pared o sobre Marcos Reforma 50 / 50×25 / 100 / Elisa, pernios vistos u ocultos regulables ±4 mm, cremonas rústicas y manillas embutidas ZERO/LIFT.
+
+## 4. Triple Acristalamiento, Herrajes Inteligentes y Acabados
+- **Composiciones Triple Vidrio con Gas Argón al 95%**:
+  - 32 mm (`4i / 10Ar / 4 / 10Ar / 4MF`): Ug = 0,80 W/m²K
+  - 44 mm (`4i / 16Ar / 4 / 16Ar / 4MF`): Ug = 0,60 W/m²K
+  - 52 mm (`4i / 20Ar / 4 / 20Ar / 4MF`): Ug = 0,50 W/m²K (reduce hasta un 75% la pérdida térmica)
+- **Vidrios Funcionales**: Acústico laminado (-44 a -47 dB), Bajo Emisivo (i), Multifuncional Control Solar (MF, g ≤ 0,38), Seguridad Templado ESG (10× más resistente) y Triplex laminado (CTE DB-SUA 2).
+- **Intercalario Térmico Curvado Warm Edge**: Continuo en esquinas (negro, marrón oscuro, marrón claro, gris) para retener el 95% de gas argón y evitar condensaciones.
+- **Decoración y Control Solar Integrado**: Barrotillos interiores (7,5/18 mm), exteriores (25/40/55 mm), cinta esmerilada Crystal Light y persianas venecianas integradas en cámara de vidrio.
+- **Seguridad y Domótica**: Herraje perimetral RC1–RC3 con bulones octogonales, bisagras ocultas hasta 150 kg, ventilación por desplazamiento paralelo de 6 mm manteniendo RC2 (solo -0,5 °C en 10 min a 0 °C frente a -2 °C en batiente tradicional), ventanas motorizadas Smart Home con sensores de CO₂/temperatura/humedad y sensores ocultos de alarma con detección a 5 mm.
+- **Carta de Acabados**: 8 foliados estándar (Gris Antracita, Roble Dorado, Nogal Intenso, Roble Sheffield, Roble Montana, Roble Natural, Cerezo Oscuro, Plata Metalizado), NOVA Spectral Ultramate, recubrimiento exterior de aluminio carta RAL sobre PVC, lacados texturados y tratamiento marino Qualicoat Seaside.
+
+## 5. Oferta Específica B2B (Empresas y Profesionales)
+- **Sectores atendidos**: Constructoras y promotoras, estudios de arquitectura e interiorismo, empresas de reformas integrales y rehabilitación energética SATE, fabricantes de casas modulares e industrializadas, almacenes/distribuidores de materiales y cadenas hoteleras/resorts/clínicas.
+- **Ventajas operativas**: Presupuesto valorado sobre planos o mediciones en 24–48 h laborables, opciones comparativas por serie en un mismo expediente, suministro nacional o instalación propia UNE 85219, Marcado CE + DoP, facturación adaptada a obra (IVA 21%, 10% reformas, 0% ISP, retención 5%, VeriFactu AEAT) y visitas técnicas al Showroom de Molina de Segura.

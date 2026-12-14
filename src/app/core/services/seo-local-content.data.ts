@@ -1,4 +1,5 @@
 import { SEO_LANDING_PAGES, SeoLandingFaq, SeoLandingPageData } from './seo-pages.data';
+import { SEO_CATALOG_LANDING_PAGES } from './seo-catalog-pages.data';
 
 export interface SeoLocalZone {
   name: string;
@@ -108,7 +109,8 @@ export const SEO_LOCAL_CONTENT: Record<string, SeoLocalContent> = {
 };
 
 export function getEnrichedLandingPages(): SeoLandingEnriched[] {
-  return SEO_LANDING_PAGES.map(page => {
+  const allPages = [...SEO_LANDING_PAGES, ...SEO_CATALOG_LANDING_PAGES];
+  return allPages.map(page => {
     const local = SEO_LOCAL_CONTENT[page.slug];
     if (!local) {
       return page;
