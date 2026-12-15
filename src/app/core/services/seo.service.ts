@@ -9,11 +9,19 @@ const BASE_URL = 'https://novaventanasypuertas.com';
 const BUSINESS_ID = `${BASE_URL}/#business`;
 const DEFAULT_TITLE = 'NOVA | Ventanas, Puertas y Cerramientos de Diseño Arquitectónico';
 const DEFAULT_DESCRIPTION =
-  'NOVA Ventanas & Puertas. Diseñamos espacios, creamos confort. Fabricación e instalación de ventanas de PVC Passivhaus, aluminio RPT de hoja oculta, puertas pivotantes RC3 y cerramientos a cota cero en Murcia y Alicante. Grupo Soto.';
+  'Ventanas PVC Passivhaus (70–82 mm), aluminio RPT hoja oculta, puertas RC3/HPL, elevables y mallorquinas Skuro en Murcia, Alicante y España. Grupo Soto.';
 
 const CATALOG_TITLE = 'Catálogo Técnico NOVA | 18 Sistemas PVC, Aluminio, Puertas y B2B';
 const CATALOG_DESCRIPTION =
-  'Catálogo técnico completo de NOVA Ventanas & Puertas (Grupo Soto): 4 series PVC (70–82 mm), Aluminio RPT, Muros Cortina, Elevables hasta 600 kg, Plegables Invisifold, Puertas RC3/HPL/Técnicas y Skuro.';
+  'Explora los 18 sistemas NOVA: 4 series PVC (70–82 mm), aluminio RPT, muros cortina, elevables 600 kg, Invisifold, puertas RC3/HPL/técnicas y Skuro.';
+
+const AREA_SERVED_GRAPH = [
+  { '@type': 'AdministrativeArea', name: 'Región de Murcia' },
+  { '@type': 'AdministrativeArea', name: 'Alicante' },
+  { '@type': 'AdministrativeArea', name: 'Almería' },
+  { '@type': 'AdministrativeArea', name: 'Albacete' },
+  { '@type': 'Country', name: 'España' }
+];
 
 @Injectable({
   providedIn: 'root'
@@ -62,6 +70,7 @@ export class SeoService {
     this.meta.updateTag({ name: 'bingbot', content: 'noindex, nofollow, noarchive, nosnippet' });
     this.removeCanonicalLink();
     this.removeDynamicJsonLd();
+    this.removeHomeFaqJsonLd();
   }
 
   applyHomeSeo(): void {
@@ -98,8 +107,13 @@ export class SeoService {
           url: canonicalUrl,
           name: CATALOG_TITLE,
           description: CATALOG_DESCRIPTION,
+          inLanguage: 'es-ES',
           isPartOf: { '@id': `${BASE_URL}/#website` },
           about: { '@id': BUSINESS_ID },
+          speakable: {
+            '@type': 'SpeakableSpecification',
+            cssSelector: ['.cat-hero__title', '.nova-direct-answer']
+          },
           mainEntity: {
             '@type': 'ItemList',
             numberOfItems: NOVA_TECHNICAL_SERIES_DATA.length,
@@ -153,6 +167,9 @@ export class SeoService {
           url: canonicalUrl,
           name: page.metaTitle,
           description: page.metaDescription,
+          inLanguage: 'es-ES',
+          isPartOf: { '@id': `${BASE_URL}/#website` },
+          about: { '@id': BUSINESS_ID },
           speakable: {
             '@type': 'SpeakableSpecification',
             cssSelector: ['.seo-hero__title', '.seo-direct-answer']
@@ -174,7 +191,7 @@ export class SeoService {
             email: 'nova@gruposoto.es',
             url: `${BASE_URL}/`
           },
-          areaServed: ['Murcia', 'Molina de Segura', 'Alicante', 'Costa Blanca', 'España']
+          areaServed: AREA_SERVED_GRAPH
         },
         {
           '@type': 'FAQPage',
@@ -224,6 +241,7 @@ export class SeoService {
 
   private injectJsonLd(payload: Record<string, unknown>): void {
     this.removeDynamicJsonLd();
+    this.removeHomeFaqJsonLd();
     const script = this.doc.createElement('script');
     script.type = 'application/ld+json';
     script.id = 'nova-dynamic-jsonld';
@@ -232,9 +250,18 @@ export class SeoService {
   }
 
   private removeDynamicJsonLd(): void {
-    const existing = this.doc.getElementById('nova-dynamic-jsonld');
-    if (existing) {
-      existing.remove();
+    for (const id of ['nova-dynamic-jsonld', 'nova-prerender-jsonld']) {
+      const existing = this.doc.getElementById(id);
+      if (existing) {
+        existing.remove();
+      }
+    }
+  }
+
+  private removeHomeFaqJsonLd(): void {
+    const homeFaq = this.doc.getElementById('home-faq-jsonld');
+    if (homeFaq) {
+      homeFaq.remove();
     }
   }
 }

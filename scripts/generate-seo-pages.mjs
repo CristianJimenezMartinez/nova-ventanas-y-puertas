@@ -22,23 +22,35 @@ const escapeHtml = str =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 
-// 1. Generar portal.html y 404.html (sin canonical hacia "/" y con noindex, nofollow estricto)
-const portalHtml = rawIndexHtml
+const WEBSITE_ID = `${BASE_URL}/#website`;
+const AREA_SERVED_GRAPH = [
+  { '@type': 'AdministrativeArea', name: 'Región de Murcia' },
+  { '@type': 'AdministrativeArea', name: 'Alicante' },
+  { '@type': 'AdministrativeArea', name: 'Almería' },
+  { '@type': 'AdministrativeArea', name: 'Albacete' },
+  { '@type': 'Country', name: 'España' }
+];
+
+// 1. Generar portal.html y 404.html (sin canonical hacia "/", sin JSON-LD de portada y con noindex estricto)
+const stripJsonLd = html =>
+  html.replace(/<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>\s*/g, '');
+
+const portalHtml = stripJsonLd(rawIndexHtml)
   .replace(/<title>[\s\S]*?<\/title>/, '<title>NOVA Portal Profesional | Gestión Interna Grupo Soto</title>')
+  .replace(/<meta name="description"[^>]*>/, '<meta name="description" content="Acceso privado al Portal Profesional CRM de NOVA Ventanas &amp; Puertas (Grupo Soto).">')
   .replace(/<link rel="canonical"[^>]*>\s*/g, '')
   .replace(/<meta name="robots"[^>]*>/g, '<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">')
   .replace(/<meta name="googlebot"[^>]*>/g, '<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">')
   .replace(/<meta name="bingbot"[^>]*>/g, '<meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet">');
 
 fs.writeFileSync(path.join(DIST_DIR, 'portal.html'), portalHtml, 'utf8');
-console.log('✅ Generado portal.html (noindex, nofollow, sin canonical duplicada)');
+console.log('✅ Generado portal.html (noindex, nofollow, sin canonical ni JSON-LD)');
 
-const notFoundHtml = portalHtml.replace(
-  /<title>[\s\S]*?<\/title>/,
-  '<title>Página no encontrada | NOVA Ventanas y Puertas</title>'
-);
+const notFoundHtml = portalHtml
+  .replace(/<title>[\s\S]*?<\/title>/, '<title>Página no encontrada (404) | NOVA Ventanas y Puertas</title>')
+  .replace(/<meta name="description"[^>]*>/, '<meta name="description" content="La página solicitada no existe en NOVA Ventanas &amp; Puertas.">');
 fs.writeFileSync(path.join(DIST_DIR, '404.html'), notFoundHtml, 'utf8');
-console.log('✅ Generado 404.html (HTTP 404 real sin Soft-404 ni canonical duplicada)');
+console.log('✅ Generado 404.html (HTTP 404 real sin Soft-404, sin canonical ni JSON-LD)');
 
 // 2. Transpilar fuente única TypeScript (src/app/core/services/*)
 const SERVICES_DIR = path.resolve('src/app/core/services');
@@ -112,7 +124,7 @@ const applyHeadMeta = (html, { title, description, canonicalUrl, imageUrl, jsonL
   if (jsonLd) {
     // Strip Home FAQPage JSON-LD from inner pages so each route owns a single clean FAQPage
     out = out.replace(/<script type="application\/ld\+json" id="home-faq-jsonld">[\s\S]*?<\/script>\s*/g, '');
-    out = out.replace('</head>', `  <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>\n</head>`);
+    out = out.replace('</head>', `  <script type="application/ld+json" id="nova-prerender-jsonld">${JSON.stringify(jsonLd)}</script>\n</head>`);
   }
   return out;
 };
@@ -139,7 +151,7 @@ console.log('✅ Enriquecido index.html con HTML semántico first-byte (18 siste
 // 4. Pre-renderizar /catalogo -> catalogo.html
 const catalogTitle = 'Catálogo Técnico NOVA | 18 Sistemas PVC, Aluminio, Puertas y B2B';
 const catalogDesc =
-  'Catálogo técnico completo de NOVA Ventanas & Puertas (Grupo Soto): 4 series PVC (70–82 mm), Aluminio RPT, Muros Cortina, Elevables hasta 600 kg, Plegables Invisifold, Puertas RC3/HPL/Técnicas y Skuro.';
+  'Explora los 18 sistemas NOVA: 4 series PVC (70–82 mm), aluminio RPT, muros cortina, elevables 600 kg, Invisifold, puertas RC3/HPL/técnicas y Skuro.';
 const catalogCanonical = `${BASE_URL}/catalogo`;
 const pvcTableHtml =
   `<table><thead><tr><th>Serie</th><th>Cámaras</th><th>Profundidad</th><th>Juntas</th><th>Triple Vidrio</th><th>Uf</th><th>Clase</th></tr></thead><tbody>` +
@@ -168,7 +180,13 @@ const catalogJsonLd = {
       url: catalogCanonical,
       name: catalogTitle,
       description: catalogDesc,
+      inLanguage: 'es-ES',
+      isPartOf: { '@id': WEBSITE_ID },
       about: { '@id': BUSINESS_ID },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['.cat-hero__title', '.nova-direct-answer']
+      },
       mainEntity: {
         '@type': 'ItemList',
         numberOfItems: NOVA_TECHNICAL_SERIES_DATA.length,
@@ -205,8 +223,8 @@ const catalogHtml = applyHeadMeta(rawIndexHtml, {
 }).replace(
   /<app-root>[\s\S]*?<\/app-root>/,
   `<app-root>${wrapShell(
-    `<h1>Catálogo Técnico Completo de Ventanas, Puertas, Portales y Cerramientos NOVA</h1>` +
-      `<p>${escapeHtml(catalogDesc)}</p>` +
+    `<h1 class="cat-hero__title">Catálogo Técnico Completo de Ventanas, Puertas, Portales y Cerramientos NOVA</h1>` +
+      `<div class="nova-direct-answer"><p>${escapeHtml(catalogDesc)}</p></div>` +
       `<section><h2>Comparativa de Sistemas de Ventanas PVC NOVA</h2>${pvcTableHtml}</section>` +
       `<section><h2>Los 18 Sistemas Técnicos del Catálogo NOVA</h2><ul>${homeSeriesHtml}</ul></section>` +
       `<section><h2>Triple Acristalamiento con Gas Argón al 95%</h2><ul>${glazingListHtml}</ul></section>` +
@@ -238,6 +256,9 @@ for (const page of ALL_LANDINGS) {
         url: canonicalUrl,
         name: page.metaTitle,
         description: page.metaDescription,
+        inLanguage: 'es-ES',
+        isPartOf: { '@id': WEBSITE_ID },
+        about: { '@id': BUSINESS_ID },
         speakable: {
           '@type': 'SpeakableSpecification',
           cssSelector: ['.seo-hero__title', '.seo-direct-answer']
@@ -259,7 +280,7 @@ for (const page of ALL_LANDINGS) {
           email: 'nova@gruposoto.es',
           url: `${BASE_URL}/`
         },
-        areaServed: ['Murcia', 'Molina de Segura', 'Alicante', 'Costa Blanca', 'España']
+        areaServed: AREA_SERVED_GRAPH
       },
       {
         '@type': 'FAQPage',
@@ -281,10 +302,17 @@ for (const page of ALL_LANDINGS) {
     .map(b => `<li><strong>${escapeHtml(b.title)}</strong>: ${escapeHtml(b.description)}</li>`)
     .join('');
 
-  const zonesHtml = page.local?.zones?.length
-    ? `<section><h2>Zonas de servicio</h2><ul>${page.local.zones
+  const localHtml = page.local
+    ? `<section><h2>${escapeHtml(page.local.climateTitle)}</h2><p>${escapeHtml(page.local.climateText)}</p>` +
+      `<h3>Zonas de servicio</h3><ul>${page.local.zones
         .map(z => `<li><strong>${escapeHtml(z.name)}</strong>: ${escapeHtml(z.detail)}</li>`)
-        .join('')}</ul></section>`
+        .join('')}</ul>` +
+      `<h3>Proyectos realizados</h3><ul>${page.local.projects
+        .map(pr => `<li><strong>${escapeHtml(pr.title)} (${escapeHtml(pr.location)}, ${escapeHtml(pr.year)})</strong>: ${escapeHtml(pr.systems)}</li>`)
+        .join('')}</ul>` +
+      `<h3>Proceso de instalación certificada UNE 85219</h3><ol>${page.local.process
+        .map(st => `<li><strong>${escapeHtml(st.title)}</strong>: ${escapeHtml(st.text)}</li>`)
+        .join('')}</ol></section>`
     : '';
 
   const faqsHtml = page.faqs
@@ -300,12 +328,13 @@ for (const page of ALL_LANDINGS) {
   }).replace(
     /<app-root>[\s\S]*?<\/app-root>/,
     `<app-root>${wrapShell(
-      `<h1>${escapeHtml(page.h1)}</h1>` +
+      `<h1 class="seo-hero__title">${escapeHtml(page.h1)}</h1>` +
         `<p><strong>${escapeHtml(page.subtitle)}</strong></p>` +
+        `<div class="nova-direct-answer seo-direct-answer"><p>${escapeHtml(page.metaDescription)}</p></div>` +
         `<p>${escapeHtml(page.introParagraphs.join(' '))}</p>` +
         `<section><h2>Especificaciones Técnicas</h2>${specsTableHtml}</section>` +
         `<section><h2>Ventajas Clave</h2><ul>${benefitsHtml}</ul></section>` +
-        zonesHtml +
+        localHtml +
         `<section><h2>Preguntas Frecuentes</h2>${faqsHtml}</section>`
     )}</app-root>`
   );

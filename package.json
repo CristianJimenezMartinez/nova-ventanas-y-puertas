@@ -5,6 +5,9 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build && node scripts/generate-seo-pages.mjs",
+    "audit:seo": "node scripts/audit-seo-geo.mjs",
+    "audit:seo:live": "node scripts/audit-seo-geo.mjs --live",
+    "indexnow": "node scripts/ping-indexnow.mjs",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },

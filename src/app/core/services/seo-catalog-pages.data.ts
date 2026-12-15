@@ -5,9 +5,9 @@ export const SEO_CATALOG_LANDING_PAGES: SeoLandingPageData[] = [
     slug: 'profesionales-b2b',
     categoryBadge: 'CANAL PROFESIONAL B2B · GRUPO SOTO',
     normativeBadge: 'CONSTRUCTORAS · ARQUITECTOS · MODULARES · HOTELES · SATE',
-    metaTitle: 'Ventanas y Puertas B2B para Constructoras, Arquitectos y Hoteles | NOVA',
+    metaTitle: 'Ventanas y Puertas B2B para Constructoras, Arquitectos y Hoteles',
     metaDescription:
-      'Suministro directo e instalación UNE 85219 de ventanas PVC Clase A, aluminio RPT, muros cortina, puertas RC3 y técnicas PVC para constructoras, arquitectos, SATE, modulares y hoteles.',
+      'Suministro B2B e instalación UNE 85219 de ventanas PVC, aluminio RPT, muros cortina y puertas RC3/técnicas para constructoras, arquitectos, SATE y hoteles.',
     h1: 'Suministro B2B de Ventanas, Puertas y Cerramientos para Empresas y Profesionales',
     subtitle:
       'Partner técnico de carpintería arquitectónica para constructoras, promotoras, estudios de arquitectura, rehabilitadores SATE, fabricantes de casas modulares, almacenes y hoteles en toda España.',
@@ -70,9 +70,9 @@ export const SEO_CATALOG_LANDING_PAGES: SeoLandingPageData[] = [
     slug: 'puertas-entrada-hpl-tecnicas-pvc',
     categoryBadge: 'PUERTAS DE ENTRADA, SEGURIDAD Y TÉCNICAS',
     normativeBadge: 'HPL 1,5 MM · LAMPRE · EN 1627 · PUERTAS TÉCNICAS PVC',
-    metaTitle: 'Puertas de Entrada HPL, Acorazadas Armor y Puertas Técnicas PVC | NOVA',
+    metaTitle: 'Puertas de Entrada HPL, Acorazadas Armor y Técnicas PVC | NOVA',
     metaDescription:
-      'Puertas de fachada en Aluminio RPT 78 mm y PVC T125 82 mm con panel HPL o Lampre, puertas acorazadas Europe/Modern/Classic/Decoline y puertas técnicas lavables en PVC para clínicas y hoteles.',
+      'Puertas de fachada Alu RPT 78 mm y PVC T125 82 mm con HPL/Lampre, acorazadas Europe/Modern/Classic/Decoline y puertas técnicas PVC para clínicas y hoteles.',
     h1: 'Puertas de Entrada HPL/Lampre, Seguridad Metálica y Puertas Técnicas en PVC',
     subtitle:
       'Gama integral de accesos residenciales y contract: paneles HPL de uso intensivo, acorazadas de acero corte láser con lana de roca basáltica, control de acceso Smart/Compact y puertas técnicas higiénicas.',
@@ -129,9 +129,9 @@ export const SEO_CATALOG_LANDING_PAGES: SeoLandingPageData[] = [
     slug: 'sistemas-plegables-invisifold-osciloparalelas',
     categoryBadge: 'PORTALES PANORÁMICOS, PLEGABLES E INVISIFOLD',
     normativeBadge: 'INVISIFOLD · PLEGABLE 7 M · CORREDERO-PARALELO PAS RC2',
-    metaTitle: 'Puertas Plegables, Invisifold y Correderas Oscilo-Paralelas PAS | NOVA',
+    metaTitle: 'Puertas Plegables, Invisifold y Oscilo-Paralelas PAS | NOVA',
     metaDescription:
-      'Puertas plegables acordeón hasta 7 m, sistema exclusivo Invisifold de hojas independientes y portales oscilo-paralelos / corredero-paralelos PAS con ventilación segura RC2 de 6 mm.',
+      'Puertas plegables acordeón hasta 7 m, sistema Invisifold de hojas independientes (apertura 100%) y portales corredero-paralelos PAS con seguridad RC2.',
     h1: 'Puertas Plegables Acordeón, Invisifold y Sistemas Oscilo-Paralelos PAS',
     subtitle:
       'Máxima apertura libre del hueco (90% a 100%) para terrazas, restaurantes, cenadores y viviendas, junto a portales correderos paralelos con ventilación segura RC2.',
@@ -190,7 +190,7 @@ export const SEO_CATALOG_LANDING_PAGES: SeoLandingPageData[] = [
     normativeBadge: 'MURO CORTINA CW 50 · UNE-EN 13830 · 6 TIPOS JARDÍN INVIERNO',
     metaTitle: 'Muros Cortina de Aluminio, Fachadas y Jardines de Invierno | NOVA',
     metaDescription:
-      'Diseño, suministro e instalación de sistemas de fachada muro cortina de aluminio de 50 mm para edificios comerciales e industriales y jardines de invierno habitables en 6 tipologías.',
+      'Diseño, suministro e instalación de muros cortina CW 50 de aluminio para edificios comerciales e industriales y jardines de invierno en 6 tipologías RPT.',
     h1: 'Sistemas de Fachada Muro Cortina de Aluminio y Jardines de Invierno',
     subtitle:
       'Ingeniería estructural de montantes y travesaños de 50 mm para edificios corporativos, comerciales e industriales, y jardines de invierno acristalados para ampliar espacios habitables.',
@@ -249,7 +249,7 @@ export const SEO_CATALOG_LANDING_PAGES: SeoLandingPageData[] = [
     normativeBadge: 'HOJA 48 MM · LAMAS 120 MM · GOZNES A PARED O MARCO REFORMA',
     metaTitle: 'Mallorquinas y Contraventanas NOVA Skuro | Murcia y Alicante',
     metaDescription:
-      'Contraventanas y mallorquinas NOVA Skuro de 48 mm con lamas machihembradas de 120 mm, goznes rústicos a pared o marco Reforma 50/100, pernios regulables ±4 mm y planos técnicos 1:1.',
+      'Contraventanas y mallorquinas NOVA Skuro de 48 mm con lamas de 120 mm, goznes rústicos a pared o marco Reforma 50/100 y pernios regulables ±4 mm.',
     h1: 'Contraventanas y Mallorquinas Arquitectónicas NOVA Skuro',
     subtitle:
       'Protección solar pasiva y oscurecimiento arquitectónico para rehabilitación, villas mediterráneas y hoteles, con herraje rústico a pared o sobre marco Reforma y pernios ocultos regulables.',

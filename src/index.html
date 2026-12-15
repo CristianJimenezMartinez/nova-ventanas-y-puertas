@@ -5,7 +5,7 @@
   <title>NOVA | Ventanas, Puertas y Cerramientos de Diseño Arquitectónico</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="NOVA Ventanas &amp; Puertas (Grupo Soto). Catálogo de 18 sistemas propios: ventanas PVC Clase A (70–82 mm), aluminio RPT hoja oculta, muros cortina, elevables hasta 600 kg, plegables Invisifold, puertas RC3/HPL/técnicas y mallorquinas Skuro en Murcia, Alicante y España.">
+  <meta name="description" content="Ventanas PVC Passivhaus (70–82 mm), aluminio RPT hoja oculta, puertas RC3/HPL, elevables y mallorquinas Skuro en Murcia, Alicante y España. Grupo Soto.">
   <link rel="canonical" href="https://novaventanasypuertas.com/">
 
   <!-- 🛠️ Autoría Técnica & Créditos de Desarrollo -->
@@ -57,146 +57,178 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Schema.org JSON-LD Principal (Entidad #business + Catálogo Completo) -->
-  <script type="application/ld+json">
+  <!-- Schema.org JSON-LD Principal (@graph: #website + #business + Catálogo Completo) -->
+  <script type="application/ld+json" id="nova-org-jsonld">
   {
     "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "@id": "https://novaventanasypuertas.com/#business",
-    "name": "NOVA Ventanas y Puertas",
-    "legalName": "GRUPO SOTO EMPRESARIAL SL",
-    "url": "https://novaventanasypuertas.com/",
-    "logo": "https://novaventanasypuertas.com/favicon.svg",
-    "image": "https://novaventanasypuertas.com/assets/images/hero-architecture.jpg",
-    "description": "Fabricación, suministro B2B e instalación UNE 85219 de 18 sistemas propios de carpintería arquitectónica: ventanas PVC Clase A (70–82 mm), aluminio RPT hoja oculta, muros cortina CW 50, jardines de invierno, correderas elevables hasta 600 kg, plegables Invisifold, puertas pivotantes/acorazadas RC3, HPL/Lampre y técnicas PVC, cortinas de cristal y mallorquinas Skuro.",
-    "telephone": "+34613754271",
-    "email": "nova@gruposoto.es",
-    "creator": {
-      "@type": "Person",
-      "name": "Cristian Jiménez Martínez",
-      "jobTitle": "Lead Developer & UI/UX Architect",
-      "url": "https://www.linkedin.com/in/cristian-jimenez-martinez/",
-      "sameAs": "https://www.linkedin.com/in/cristian-jimenez-martinez/"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Polígono Industrial La Serreta",
-      "addressLocality": "Molina de Segura",
-      "addressRegion": "Murcia",
-      "postalCode": "30500",
-      "addressCountry": "ES"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 38.0528,
-      "longitude": -1.2133
-    },
-    "parentOrganization": {
-      "@type": "Organization",
-      "name": "Grupo Soto",
-      "url": "https://gruposoto.es"
-    },
-    "areaServed": [
-      { "@type": "AdministrativeArea", "name": "Murcia" },
-      { "@type": "AdministrativeArea", "name": "Alicante" },
-      { "@type": "Country", "name": "España" }
-    ],
-    "openingHoursSpecification": [
+    "@graph": [
       {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "08:30",
-        "closes": "19:30"
-      }
-    ],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Catálogo Técnico de 18 Sistemas NOVA Ventanas y Puertas",
-      "url": "https://novaventanasypuertas.com/catalogo",
-      "itemListElement": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Ventanas de PVC Clase A (Revolution 82, Elite Plus 70, Lux 70 y Protec 72)",
-            "url": "https://novaventanasypuertas.com/ventanas-pvc-passivhaus",
-            "description": "4 sistemas de ventanas PVC (70–82 mm, Uf desde 1,0 y Uw desde 0,72 W/m²K) con triple vidrio Argón 95%, Warm Edge curvado, soldadura oculta y recubrimiento exterior de aluminio opcional."
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Ventanas de Aluminio RPT Hoja Oculta (NOVA ALU MINIMAL 75)",
-            "url": "https://novaventanasypuertas.com/ventanas-aluminio-hoja-oculta",
-            "description": "Aluminio arquitectónico con sección vista exterior de 50 mm, poliamida 35 mm, bisagras ocultas hasta 150 kg y lacado marino Qualicoat Seaside."
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Muros Cortina de Aluminio CW 50 y Jardines de Invierno",
-            "url": "https://novaventanasypuertas.com/muro-cortina-fachadas-jardin-invierno",
-            "description": "Fachadas ligeras de montantes y travesaños de 50 mm para edificios comerciales y corporativos, y jardines de invierno en 6 tipologías geométricas."
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Correderas Elevables a Cota Cero (Horizon Lift Aluminio y Motion 82 Max PVC)",
-            "url": "https://novaventanasypuertas.com/correderas-elevables-cota-cero",
-            "description": "Sistemas elevables de gran formato hasta 600 kg/hoja en aluminio (esquina 90° sin poste) y hasta 6,0×2,7 m en PVC con +20% luz natural."
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Puertas Plegables Acordeón, Invisifold y Portales Oscilo-Paralelos PAS",
-            "url": "https://novaventanasypuertas.com/sistemas-plegables-invisifold-osciloparalelas",
-            "description": "Apertura total del 90–100% del hueco hasta 7 m, sistema exclusivo Invisifold de hojas independientes y ventilación paralela PAS de 6 mm con RC2 activo."
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Puertas Pivotantes Monumentales y Acorazadas RC3 (NOVA SHIELD)",
-            "url": "https://novaventanasypuertas.com/puertas-pivotantes-acorazadas-rc3",
-            "description": "Puertas de entrada pivotantes hasta 3.200 mm con panel coplanar 95 mm, Ud desde 0,68 W/m²K, seguridad DIN EN 1627 RC3 y control biométrico."
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Puertas de Entrada HPL/Lampre, Acorazadas Armor y Puertas Técnicas PVC",
-            "url": "https://novaventanasypuertas.com/puertas-entrada-hpl-tecnicas-pvc",
-            "description": "Puertas de fachada Aluminio RPT 78 mm y PVC T125 82 mm con HPL/Lampre, colecciones acorazadas Europe/Modern/Classic/Decoline y puertas técnicas lavables para clínicas y hoteles."
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Cortinas de Cristal, Pérgolas Bioclimáticas y Mallorquinas NOVA Skuro",
-            "url": "https://novaventanasypuertas.com/mallorquinas-contraventanas-skuro",
-            "description": "Cerramientos sin perfiles verticales, pérgolas bioclimáticas motorizadas y contraventanas Skuro de 48 mm con lamas de 120 mm y marcos Reforma 50/100."
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Suministro B2B para Constructoras, Promotoras, Arquitectos, Modulares y Hoteles",
-            "url": "https://novaventanasypuertas.com/profesionales-b2b",
-            "description": "Valoración en 24–48 h, suministro nacional directo a obra o instalación propia UNE 85219, Marcado CE, DoP, facturación 0% ISP/VeriFactu y Showroom en Molina de Segura."
-          }
+        "@type": "WebSite",
+        "@id": "https://novaventanasypuertas.com/#website",
+        "url": "https://novaventanasypuertas.com/",
+        "name": "NOVA Ventanas & Puertas",
+        "alternateName": "NOVA Ventanas y Puertas Grupo Soto",
+        "inLanguage": "es-ES",
+        "publisher": {
+          "@id": "https://novaventanasypuertas.com/#business"
         }
-      ]
-    }
+      },
+      {
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://novaventanasypuertas.com/#business",
+        "name": "NOVA Ventanas y Puertas",
+        "legalName": "GRUPO SOTO EMPRESARIAL SL",
+        "url": "https://novaventanasypuertas.com/",
+        "logo": "https://novaventanasypuertas.com/favicon.svg",
+        "image": "https://novaventanasypuertas.com/assets/images/hero-architecture.jpg",
+        "priceRange": "€€–€€€",
+        "description": "Fabricación, suministro B2B e instalación UNE 85219 de 18 sistemas propios de carpintería arquitectónica: ventanas PVC Clase A (70–82 mm), aluminio RPT hoja oculta, muros cortina CW 50, jardines de invierno, correderas elevables hasta 600 kg, plegables Invisifold, puertas pivotantes/acorazadas RC3, HPL/Lampre y técnicas PVC, cortinas de cristal y mallorquinas Skuro.",
+        "telephone": "+34613754271",
+        "email": "nova@gruposoto.es",
+        "sameAs": [
+          "https://gruposoto.es/",
+          "https://gruposoto.es/ventanas-y-puertas"
+        ],
+        "knowsAbout": [
+          "Ventanas de PVC Passivhaus UNE-EN 12608 Clase A",
+          "Ventanas de Aluminio RPT Hoja Oculta Qualicoat Seaside",
+          "Puertas Pivotantes Monumentales y Acorazadas DIN EN 1627 RC3",
+          "Correderas Elevables a Cota Cero CTE DB-SUA",
+          "Puertas Plegables Invisifold y Portales Oscilo-Paralelos PAS",
+          "Muros Cortina de Aluminio CW 50 y Jardines de Invierno",
+          "Instalación de Carpintería Exterior según UNE 85219",
+          "Deducciones Fiscales IRPF por Eficiencia Energética CTE DB-HE"
+        ],
+        "creator": {
+          "@type": "Person",
+          "name": "Cristian Jiménez Martínez",
+          "jobTitle": "Lead Developer & UI/UX Architect",
+          "url": "https://www.linkedin.com/in/cristian-jimenez-martinez/",
+          "sameAs": "https://www.linkedin.com/in/cristian-jimenez-martinez/"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Polígono Industrial La Serreta",
+          "addressLocality": "Molina de Segura",
+          "addressRegion": "Murcia",
+          "postalCode": "30500",
+          "addressCountry": "ES"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 38.0528,
+          "longitude": -1.2133
+        },
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Grupo Soto",
+          "url": "https://gruposoto.es"
+        },
+        "areaServed": [
+          { "@type": "AdministrativeArea", "name": "Región de Murcia" },
+          { "@type": "AdministrativeArea", "name": "Alicante" },
+          { "@type": "AdministrativeArea", "name": "Almería" },
+          { "@type": "AdministrativeArea", "name": "Albacete" },
+          { "@type": "Country", "name": "España" }
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:30",
+            "closes": "19:30"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Catálogo Técnico de 18 Sistemas NOVA Ventanas y Puertas",
+          "url": "https://novaventanasypuertas.com/catalogo",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Ventanas de PVC Clase A (Revolution 82, Elite Plus 70, Lux 70 y Protec 72)",
+                "url": "https://novaventanasypuertas.com/ventanas-pvc-passivhaus",
+                "description": "4 sistemas de ventanas PVC (70–82 mm, Uf desde 1,0 y Uw desde 0,72 W/m²K) con triple vidrio Argón 95%, Warm Edge curvado, soldadura oculta y recubrimiento exterior de aluminio opcional."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Ventanas de Aluminio RPT Hoja Oculta (NOVA ALU MINIMAL 75)",
+                "url": "https://novaventanasypuertas.com/ventanas-aluminio-hoja-oculta",
+                "description": "Aluminio arquitectónico con sección vista exterior de 50 mm, poliamida 35 mm, bisagras ocultas hasta 150 kg y lacado marino Qualicoat Seaside."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Muros Cortina de Aluminio CW 50 y Jardines de Invierno",
+                "url": "https://novaventanasypuertas.com/muro-cortina-fachadas-jardin-invierno",
+                "description": "Fachadas ligeras de montantes y travesaños de 50 mm para edificios comerciales y corporativos, y jardines de invierno en 6 tipologías geométricas."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Correderas Elevables a Cota Cero (Horizon Lift Aluminio y Motion 82 Max PVC)",
+                "url": "https://novaventanasypuertas.com/correderas-elevables-cota-cero",
+                "description": "Sistemas elevables de gran formato hasta 600 kg/hoja en aluminio (esquina 90° sin poste) y hasta 6,0×2,7 m en PVC con +20% luz natural."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Puertas Plegables Acordeón, Invisifold y Portales Oscilo-Paralelos PAS",
+                "url": "https://novaventanasypuertas.com/sistemas-plegables-invisifold-osciloparalelas",
+                "description": "Apertura total del 90–100% del hueco hasta 7 m, sistema exclusivo Invisifold de hojas independientes y ventilación paralela PAS de 6 mm con RC2 activo."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Puertas Pivotantes Monumentales y Acorazadas RC3 (NOVA SHIELD)",
+                "url": "https://novaventanasypuertas.com/puertas-pivotantes-acorazadas-rc3",
+                "description": "Puertas de entrada pivotantes hasta 3.200 mm con panel coplanar 95 mm, Ud desde 0,68 W/m²K, seguridad DIN EN 1627 RC3 y control biométrico."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Puertas de Entrada HPL/Lampre, Acorazadas Armor y Puertas Técnicas PVC",
+                "url": "https://novaventanasypuertas.com/puertas-entrada-hpl-tecnicas-pvc",
+                "description": "Puertas de fachada Aluminio RPT 78 mm y PVC T125 82 mm con HPL/Lampre, colecciones acorazadas Europe/Modern/Classic/Decoline y puertas técnicas lavables para clínicas y hoteles."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Cortinas de Cristal, Pérgolas Bioclimáticas y Mallorquinas NOVA Skuro",
+                "url": "https://novaventanasypuertas.com/mallorquinas-contraventanas-skuro",
+                "description": "Cerramientos sin perfiles verticales, pérgolas bioclimáticas motorizadas y contraventanas Skuro de 48 mm con lamas de 120 mm y marcos Reforma 50/100."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Suministro B2B para Constructoras, Promotoras, Arquitectos, Modulares y Hoteles",
+                "url": "https://novaventanasypuertas.com/profesionales-b2b",
+                "description": "Valoración en 24–48 h, suministro nacional directo a obra o instalación propia UNE 85219, Marcado CE, DoP, facturación 0% ISP/VeriFactu y Showroom en Molina de Segura."
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
   </script>
   <script type="application/ld+json" id="home-faq-jsonld">
