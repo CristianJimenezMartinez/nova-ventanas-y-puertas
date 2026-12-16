@@ -102,6 +102,7 @@ jobs:
             echo "${{ secrets.VPS_PASSWORD }}" | sudo -S ln -sf /etc/nginx/sites-available/novaventanasypuertas.conf /etc/nginx/sites-enabled/novaventanasypuertas.conf
 
             echo "${{ secrets.VPS_PASSWORD }}" | sudo -S nginx -t
+            [ -L /etc/nginx/sites-enabled/default ] || (echo "${{ secrets.VPS_PASSWORD }}" | sudo -S ln -sf /etc/nginx/sites-available/default /etc/nginx/sites-enabled/default)
             echo "${{ secrets.VPS_PASSWORD }}" | sudo -S systemctl reload nginx
             echo "✅ Despliegue Full-Stack NOVA completado con éxito."
 
@@ -114,5 +115,6 @@ jobs:
           script: |
             echo "🔍 Probando Web Pública, Portal y API PostgreSQL db_nova:"
             curl -s -k -I -H "Host: novaventanasypuertas.com" https://127.0.0.1/ | head -n 1
+            curl -s -k -I -H "Host: gruposoto.es" https://127.0.0.1/ | head -n 1 | grep -q "200\|301"
             curl -s -k -I -H "Host: novaventanasypuertas.com" https://127.0.0.1/portal | head -n 1
             curl -s -k -H "Host: novaventanasypuertas.com" https://127.0.0.1/api/v1/health
